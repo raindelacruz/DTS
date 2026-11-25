@@ -30,8 +30,8 @@ require APPROOT.'/views/components/page_header.php';
         <p class="form-text">Fields marked * are required.</p><div class="row g-3">
 
         <div class="col-lg-6">
-            <label class="form-label fw-semibold">Tracking Number</label>
-            <input type="text" class="form-control" value="<?php echo htmlspecialchars($data['next_slip_number'] ?? ''); ?>" readonly>
+            <label class="form-label fw-semibold" for="action_slip_tracking_number">Tracking Number</label>
+            <input id="action_slip_tracking_number" type="text" class="form-control" value="<?php echo htmlspecialchars($data['next_slip_number'] ?? ''); ?>" readonly>
         </div>
         <div class="col-lg-6">
             <label for="title" class="form-label fw-semibold">Title</label>
