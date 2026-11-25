@@ -20,6 +20,12 @@ Restore the pre-Phase-1 shared header/footer and dts-ui.css together from the sa
 
 After restoring references, remove only unused Phase 1 assets/partials/tests if desired. Do not bulk-delete assets or restore unrelated files. No database rollback, data import or environment change is required.
 
-## Deployment recommendations
+## Phase 2 recovery
+
+The Phase 2 commit is titled `Standardize dashboard and document management interfaces`. Revert only that commit to retain Phase 1 (`d80faa5`) and the accepted Create baseline (`f2c6cf9`). Preserve the unrelated unstaged Action Slip files; review any conflicts before applying a revert. No database migration or rollback is involved.
+
+The local pre-Phase-2 snapshot is `C:\Users\HUAWEI\.codex\backups\dts-uiux-phase2-20261125`. Its manifest records HEAD d80faa5 and SHA-256 file hashes. It includes the prior views/assets and unrelated work as recovery evidence; do not restore the entire snapshot over later work. Restore a consistent set of Phase 2 views, shared selection/interaction changes and conditional layout references together when recovering manually.
+
+## Deployment recommendations (all phases)
 
 Do not deploy directly to production. Review Phase 1, complete remaining staging gates, deploy a consistent set of PHP/CSS/JS files, verify static assets and authentication under the real CSP, and retain the previous release directory. Follow the same phase-scoped recovery process for later phases.

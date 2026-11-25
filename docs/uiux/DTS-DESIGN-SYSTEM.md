@@ -52,4 +52,12 @@ The original client pagination keeps ten rows per page and the same selector/dat
 
 ## Remaining work
 
-Module-specific form adapters, history layouts, semantic status mappings, authentication styles and more extensive screen-reader/contrast audits belong to subsequent approved phases. Do not replace the accepted Create engine merely to remove duplication before an adapter has equivalent regression coverage.
+Phase 2 adds document form adapters, history layouts and presentation status mappings. Authentication styles and more extensive screen-reader/contrast audits belong to subsequent approved phases. Do not replace the accepted Create engine merely to remove duplication before an adapter has equivalent regression coverage.
+
+## Document module adapters (Phase 2)
+
+The dashboard/document views opt into dts-documents.css/js through dtsModule. Document Details additionally opts into dts-document-details.css/js. Create does not opt in. Shared selection options may include a group label; search hides headings with no matching options. Edit reference search filters the existing native select without replacing its name/value, and particulars grow with content.
+
+Detail upload decoration retains each original input's name, accept and required attributes, derives the extension list from accept, and receives the existing maximum-size constant from the view. Client feedback supplements existing server controls. Original delegation selection/validation/confirmation is retained in the detail asset.
+
+Shared submit progress uses a task boundary so later validation/confirmation listeners can cancel submission before controls are disabled. Error summaries focus the first existing invalid field, falling back to the summary. These opt-in behaviors do not initialize the accepted Create engine.

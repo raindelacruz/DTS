@@ -1,340 +1,69 @@
 <?php
+require_once APPROOT . '/views/components/ui.php';
 $documentData = $documentData ?? [];
-$selectedThruDepartmentId = isset($selectedThruDepartmentId) ? (int) $selectedThruDepartmentId : 0;
-$selectedToDepartmentIds = array_map('intval', $selectedToDepartmentIds ?? []);
-$selectedCcDepartmentIds = array_map('intval', $selectedCcDepartmentIds ?? []);
-$selectedDelegateDepartmentIds = array_map('intval', $selectedDelegateDepartmentIds ?? []);
-$selectedManagerIds = array_map('intval', $selectedManagerIds ?? []);
-$selectedStaffIds = array_map('intval', $selectedStaffIds ?? []);
+$selectedThruDepartmentId = (int) ($selectedThruDepartmentId ?? 0);
 $isDivisionManager = $isDivisionManager ?? false;
-$isDivisionStaff = $isDivisionStaff ?? false;
 $canSendToDivisionManagers = $canSendToDivisionManagers ?? false;
-$submitLabel = $submitLabel ?? 'Save Document';
-$formAction = $formAction ?? '';
-$cancelUrl = $cancelUrl ?? (URLROOT . '/documents');
-$showAttachmentHint = $showAttachmentHint ?? false;
-$nextPrefix = $nextPrefix ?? '';
 $errors = $errors ?? [];
 $formMessage = $formMessage ?? '';
+$nextPrefix = $nextPrefix ?? '';
+$cancelUrl = $cancelUrl ?? (URLROOT . '/documents');
+$fieldAttributes = static function ($field) use ($errors) {
+    return !empty($errors[$field]) ? ' aria-invalid="true" aria-describedby="' . dtsUiEscape($field) . '-error"' : '';
+};
+$fieldError = static function ($field) use ($errors) {
+    if (!empty($errors[$field])) echo '<div class="invalid-feedback d-block" id="' . dtsUiEscape($field) . '-error">' . dtsUiEscape($errors[$field]) . '</div>';
+};
+$recipientField = static function ($id, $name, $label, $options, $selected, $errorKey) use ($errors) {
+    $uiSelection = ['id'=>$id,'name'=>$name,'label'=>$label,'options'=>$options,'selected'=>array_map('intval',$selected),'error'=>$errors[$errorKey] ?? ''];
+    require APPROOT . '/views/components/selection.php';
+};
+$departmentOptions = array_map(static fn($dept)=>['value'=>(int)$dept['id'],'label'=>$dept['division_name']], $departments);
 ?>
-
-<form action="<?php echo $formAction; ?>" method="POST" enctype="multipart/form-data">
+<form action="<?php echo dtsUiUrl($formAction ?? ''); ?>" method="POST" enctype="multipart/form-data" data-dts-form data-dts-unsaved class="dts-edit-form">
     <?php echo csrfInput(); ?>
-    <?php if ($formMessage !== ''): ?>
-        <div class="alert alert-danger mb-4"><?php echo htmlspecialchars($formMessage); ?></div>
-    <?php endif; ?>
-    <?php if ($nextPrefix !== ''): ?>
-        <div class="row g-4 mb-1">
-            <div class="col-md-6">
-                <label class="form-label fw-semibold" for="next_prefix">Next Prefix</label>
-                <input
-                    type="text"
-                    id="next_prefix"
-                    class="form-control"
-                    value="<?php echo htmlspecialchars($nextPrefix); ?>"
-                    readonly
-                    aria-describedby="next_prefix_help"
-                >
-                <div class="form-text" id="next_prefix_help">This is the next generated prefix for your department.</div>
+    <?php if (!empty($errors) || $formMessage !== ''):
+        $fieldMap=['to_department_ids'=>'to-department-list-trigger','cc_department_ids'=>'cc-department-list-trigger','delegate_department_ids'=>'delegate-department-list-trigger','manager_recipient_ids'=>'division-manager-list-trigger','assigned_staff_ids'=>'staff-recipient-list-trigger'];
+        $errorLinks=[]; foreach($errors as $field=>$message)$errorLinks[]=['field'=>$fieldMap[$field] ?? $field,'message'=>$message];
+        $uiFeedback=['type'=>'error','title'=>$formMessage ?: 'Please correct the highlighted fields.','errors'=>$errorLinks,'focus'=>true]; require APPROOT . '/views/components/feedback.php';
+    endif; ?>
+    <div class="dts-document-form-columns">
+        <section class="dts-section" aria-labelledby="edit-info-heading">
+            <?php if ($nextPrefix !== ''): ?><div class="dts-generated-number"><label for="next_prefix">Next Prefix</label><input id="next_prefix" class="form-control" value="<?php echo dtsUiEscape($nextPrefix); ?>" readonly aria-describedby="next_prefix_help"><div id="next_prefix_help" class="form-text">This is the next generated prefix for your department.</div></div><?php endif; ?>
+            <?php $uiSection=['id'=>'edit-info-heading','number'=>'01','title'=>'Document information']; require APPROOT . '/views/components/section_header.php'; ?>
+            <p class="dts-required-note">Fields marked * are required.</p>
+            <div class="row g-3">
+                <div class="col-md-7"><label for="title" class="form-label">Document title <span class="dts-field-required" aria-hidden="true">*</span></label><input id="title" name="title" type="text" class="form-control<?php echo !empty($errors['title'])?' is-invalid':''; ?>" value="<?php echo dtsUiEscape($documentData['title'] ?? ''); ?>" required<?php echo $fieldAttributes('title'); ?>><?php $fieldError('title'); ?></div>
+                <div class="col-md-5"><label for="type" class="form-label">Type <span class="dts-field-required" aria-hidden="true">*</span></label><input id="type" name="type" type="text" class="form-control<?php echo !empty($errors['type'])?' is-invalid':''; ?>" value="<?php echo dtsUiEscape($documentData['type'] ?? ''); ?>" required<?php echo $fieldAttributes('type'); ?>><?php $fieldError('type'); ?></div>
+                <div class="col-12"><label for="particulars" class="form-label">Particulars <span class="dts-field-optional">(optional)</span></label><textarea id="particulars" name="particulars" rows="2" data-dts-autogrow class="form-control<?php echo !empty($errors['particulars'])?' is-invalid':''; ?>"<?php echo $fieldAttributes('particulars'); ?>><?php echo dtsUiEscape($documentData['particulars'] ?? ''); ?></textarea><?php $fieldError('particulars'); ?></div>
+                <div class="col-12" data-dts-reference><label for="reference_document_id" class="form-label">Document reference <span class="dts-field-optional">(optional)</span></label><select id="reference_document_id" name="reference_document_id" class="form-select<?php echo !empty($errors['reference_document_id'])?' is-invalid':''; ?>"<?php echo $fieldAttributes('reference_document_id'); ?>><option value="">None</option><?php foreach (($referenceDocuments ?? []) as $referenceDocument): ?><option value="<?php echo (int)$referenceDocument['id']; ?>"<?php echo (int)($documentData['reference_document_id'] ?? 0)===(int)$referenceDocument['id']?' selected':''; ?>><?php echo dtsUiEscape(($referenceDocument['prefix'] ?? 'Document').' - '.($referenceDocument['title'] ?? 'Untitled')); ?></option><?php endforeach; ?></select><?php $fieldError('reference_document_id'); ?></div>
             </div>
-        </div>
-    <?php endif; ?>
-    <div class="row g-4">
-        <div class="col-md-6">
-            <label class="form-label fw-semibold" for="title">Title</label>
-            <input
-                type="text"
-                id="title"
-                name="title"
-                class="form-control <?php echo !empty($errors['title']) ? 'is-invalid' : ''; ?>"
-                value="<?php echo htmlspecialchars($documentData['title'] ?? ''); ?>"
-                required
-            >
-            <?php if (!empty($errors['title'])): ?><div class="invalid-feedback d-block"><?php echo htmlspecialchars($errors['title']); ?></div><?php endif; ?>
-        </div>
-        <div class="col-md-6">
-            <label class="form-label fw-semibold" for="type">Type</label>
-            <input
-                type="text"
-                id="type"
-                name="type"
-                class="form-control <?php echo !empty($errors['type']) ? 'is-invalid' : ''; ?>"
-                value="<?php echo htmlspecialchars($documentData['type'] ?? ''); ?>"
-                required
-            >
-            <?php if (!empty($errors['type'])): ?><div class="invalid-feedback d-block"><?php echo htmlspecialchars($errors['type']); ?></div><?php endif; ?>
-        </div>
-        <div class="col-12">
-            <label class="form-label fw-semibold" for="particulars">Particulars</label>
-            <textarea
-                id="particulars"
-                name="particulars"
-                rows="4"
-                class="form-control <?php echo !empty($errors['particulars']) ? 'is-invalid' : ''; ?>"
-                placeholder="Add the document particulars or short context."
-            ><?php echo htmlspecialchars($documentData['particulars'] ?? ''); ?></textarea>
-            <div class="form-text">Use this textbox for key details, context, or a short summary of the document.</div>
-            <?php if (!empty($errors['particulars'])): ?><div class="invalid-feedback d-block"><?php echo htmlspecialchars($errors['particulars']); ?></div><?php endif; ?>
-        </div>
-        <div class="col-12">
-            <label class="form-label fw-semibold" for="reference_document_id">Document Reference</label>
-            <select
-                name="reference_document_id"
-                id="reference_document_id"
-                class="form-select <?php echo !empty($errors['reference_document_id']) ? 'is-invalid' : ''; ?>"
-            >
-                <option value="">None</option>
-                <?php foreach (($referenceDocuments ?? []) as $referenceDocument): ?>
-                    <?php $referenceDocumentId = (int) ($referenceDocument['id'] ?? 0); ?>
-                    <option
-                        value="<?php echo $referenceDocumentId; ?>"
-                        <?php echo (int) ($documentData['reference_document_id'] ?? 0) === $referenceDocumentId ? 'selected' : ''; ?>
-                    >
-                        <?php echo htmlspecialchars(($referenceDocument['prefix'] ?? 'Document') . ' - ' . ($referenceDocument['title'] ?? 'Untitled')); ?>
-                    </option>
-                <?php endforeach; ?>
-            </select>
-            <div class="form-text">Optional. Link this document to an earlier related or replied-to document.</div>
-            <?php if (!empty($errors['reference_document_id'])): ?><div class="invalid-feedback d-block"><?php echo htmlspecialchars($errors['reference_document_id']); ?></div><?php endif; ?>
-        </div>
-        <div class="col-lg-4">
-            <label class="form-label fw-semibold" for="thru_department_id">THRU Department</label>
-            <select name="thru_department_id" id="thru_department_id" class="form-select">
-                <option value="">None</option>
-                <?php foreach ($departments as $dept): ?>
-                    <option value="<?php echo $dept['id']; ?>" <?php echo $selectedThruDepartmentId === (int) $dept['id'] ? 'selected' : ''; ?>>
-                        <?php echo htmlspecialchars($dept['division_name']); ?>
-                    </option>
-                <?php endforeach; ?>
-            </select>
-            <div class="form-text">Choose one THRU department only when a clearance step is needed.</div>
-        </div>
-        <div class="col-lg-4">
-            <label class="form-label fw-semibold">TO Departments</label>
-            <div class="route-search-wrap">
-                <input
-                    type="search"
-                    class="form-control route-search-input"
-                    placeholder="Search TO departments"
-                    aria-label="Search TO departments"
-                    data-route-search-target="to-department-list"
-                >
-            </div>
-            <div class="route-checkbox-group" id="to-department-list" role="group" aria-label="TO Departments">
-                <?php foreach ($departments as $dept): ?>
-                    <?php $deptId = (int) $dept['id']; ?>
-                    <label class="route-checkbox-item" for="to_department_<?php echo $deptId; ?>" data-route-label="<?php echo htmlspecialchars(strtolower($dept['division_name']), ENT_QUOTES, 'UTF-8'); ?>">
-                        <input
-                            class="form-check-input"
-                            type="checkbox"
-                            id="to_department_<?php echo $deptId; ?>"
-                            name="to_department_ids[]"
-                            value="<?php echo $deptId; ?>"
-                            <?php echo in_array($deptId, $selectedToDepartmentIds, true) ? 'checked' : ''; ?>
-                        >
-                        <span><?php echo htmlspecialchars($dept['division_name']); ?></span>
-                    </label>
-                <?php endforeach; ?>
-                <div class="route-empty-state d-none" data-route-empty>No departments match your search.</div>
-            </div>
-            <div class="form-text">Select one or more main recipient departments.</div>
-            <?php if (!empty($errors['to_department_ids'])): ?><div class="invalid-feedback d-block"><?php echo htmlspecialchars($errors['to_department_ids']); ?></div><?php endif; ?>
-        </div>
-        <div class="col-lg-4">
-            <label class="form-label fw-semibold">CC Departments</label>
-            <div class="route-search-wrap">
-                <input
-                    type="search"
-                    class="form-control route-search-input"
-                    placeholder="Search CC departments"
-                    aria-label="Search CC departments"
-                    data-route-search-target="cc-department-list"
-                >
-            </div>
-            <div class="route-checkbox-group" id="cc-department-list" role="group" aria-label="CC Departments">
-                <?php foreach ($departments as $dept): ?>
-                    <?php $deptId = (int) $dept['id']; ?>
-                    <label class="route-checkbox-item" for="cc_department_<?php echo $deptId; ?>" data-route-label="<?php echo htmlspecialchars(strtolower($dept['division_name']), ENT_QUOTES, 'UTF-8'); ?>">
-                        <input
-                            class="form-check-input"
-                            type="checkbox"
-                            id="cc_department_<?php echo $deptId; ?>"
-                            name="cc_department_ids[]"
-                            value="<?php echo $deptId; ?>"
-                            <?php echo in_array($deptId, $selectedCcDepartmentIds, true) ? 'checked' : ''; ?>
-                        >
-                        <span><?php echo htmlspecialchars($dept['division_name']); ?></span>
-                    </label>
-                <?php endforeach; ?>
-                <div class="route-empty-state d-none" data-route-empty>No departments match your search.</div>
-            </div>
-            <div class="form-text">Use CC for offices that only need a copy or visibility.</div>
-        </div>
-        <?php if ($canSendToDivisionManagers): ?>
-            <div class="col-lg-4">
-                <label class="form-label fw-semibold">Division Managers</label>
-                <div class="route-search-wrap">
-                    <input
-                        type="search"
-                        class="form-control route-search-input"
-                        placeholder="Search division managers"
-                        aria-label="Search division managers"
-                        data-route-search-target="division-manager-list"
-                    >
+        </section>
+        <section class="dts-section" aria-labelledby="edit-routing-heading">
+            <?php $uiSection=['id'=>'edit-routing-heading','number'=>'02','title'=>'Routing and recipients']; require APPROOT . '/views/components/section_header.php'; ?>
+            <p class="dts-required-note">Choose at least one TO department or an eligible internal recipient.</p>
+            <div class="row g-3">
+                <div class="col-12"><label for="thru_department_id" class="form-label">THRU Department</label><select name="thru_department_id" id="thru_department_id" class="form-select"><option value="">None</option><?php foreach($departments as $dept): ?><option value="<?php echo (int)$dept['id']; ?>"<?php echo $selectedThruDepartmentId===(int)$dept['id']?' selected':''; ?>><?php echo dtsUiEscape($dept['division_name']); ?></option><?php endforeach; ?></select><div class="form-text">Choose one department when a clearance step is needed.</div></div>
+                <div class="col-md-6"><?php $recipientField('to-department-list','to_department_ids[]','TO Departments',$departmentOptions,$selectedToDepartmentIds ?? [],'to_department_ids'); ?></div>
+                <div class="col-md-6"><?php $recipientField('cc-department-list','cc_department_ids[]','CC Departments',$departmentOptions,$selectedCcDepartmentIds ?? [],'cc_department_ids'); ?></div>
+                <div class="col-12">
+                    <?php if($canSendToDivisionManagers):
+                        $managerOptions=[];foreach(($divisionManagers ?? []) as $manager){$name=trim(($manager['firstname'] ?? '').' '.(!empty($manager['middle_initial'])?$manager['middle_initial'].'. ':'').($manager['lastname'] ?? ''));$managerOptions[]=['value'=>(int)$manager['id'],'label'=>$name];}
+                        $recipientField('division-manager-list','manager_recipient_ids[]','Division Managers',$managerOptions,$selectedManagerIds ?? [],'manager_recipient_ids');
+                    elseif(!$isDivisionManager):
+                        $options=array_map(static fn($dept)=>['value'=>(int)$dept['id'],'label'=>$dept['division_name']],$childDepartments ?? []);
+                        $recipientField('delegate-department-list','delegate_department_ids[]','Own Division',$options,$selectedDelegateDepartmentIds ?? [],'delegate_department_ids');
+                    else:
+                        $staffOptions=[];foreach(($divisionStaff ?? []) as $staff){$name=trim(($staff['firstname'] ?? '').' '.(!empty($staff['middle_initial'])?$staff['middle_initial'].'. ':'').($staff['lastname'] ?? ''));$staffOptions[]=['value'=>(int)$staff['id'],'label'=>$name];}
+                        $recipientField('staff-recipient-list','assigned_staff_ids[]','Target Staff',$staffOptions,$selectedStaffIds ?? [],'assigned_staff_ids');
+                    endif; ?>
                 </div>
-                <div class="route-checkbox-group" id="division-manager-list" role="group" aria-label="Division Managers">
-                    <?php if (!empty($divisionManagers)): ?>
-                        <?php foreach ($divisionManagers as $manager): ?>
-                            <?php
-                                $managerId = (int) $manager['id'];
-                                $managerName = trim(($manager['firstname'] ?? '') . ' ' . (!empty($manager['middle_initial']) ? $manager['middle_initial'] . '. ' : '') . ($manager['lastname'] ?? ''));
-                            ?>
-                            <label class="route-checkbox-item" for="manager_recipient_<?php echo $managerId; ?>" data-route-label="<?php echo htmlspecialchars(strtolower($managerName), ENT_QUOTES, 'UTF-8'); ?>">
-                                <input
-                                    class="form-check-input"
-                                    type="checkbox"
-                                    id="manager_recipient_<?php echo $managerId; ?>"
-                                    name="manager_recipient_ids[]"
-                                    value="<?php echo $managerId; ?>"
-                                    <?php echo in_array($managerId, $selectedManagerIds, true) ? 'checked' : ''; ?>
-                                >
-                                <span><?php echo htmlspecialchars($managerName); ?></span>
-                            </label>
-                        <?php endforeach; ?>
-                    <?php else: ?>
-                        <div class="text-muted small">No active managers are assigned to your division.</div>
-                    <?php endif; ?>
-                    <div class="route-empty-state d-none" data-route-empty>No managers match your search.</div>
-                </div>
-                <div class="form-text">Select one or more managers in your division for release.</div>
-                <?php if (!empty($errors['manager_recipient_ids'])): ?><div class="invalid-feedback d-block"><?php echo htmlspecialchars($errors['manager_recipient_ids']); ?></div><?php endif; ?>
             </div>
-        <?php elseif (!$isDivisionManager): ?>
-            <div class="col-lg-4">
-                <label class="form-label fw-semibold">Own Division</label>
-                <div class="route-search-wrap">
-                    <input
-                        type="search"
-                        class="form-control route-search-input"
-                        placeholder="Search own divisions"
-                        aria-label="Search own divisions"
-                        data-route-search-target="delegate-department-list"
-                    >
-                </div>
-                <div class="route-checkbox-group" id="delegate-department-list" role="group" aria-label="Own Division">
-                    <?php if (!empty($childDepartments)): ?>
-                        <?php foreach ($childDepartments as $dept): ?>
-                            <?php $deptId = (int) $dept['id']; ?>
-                            <label class="route-checkbox-item" for="delegate_department_<?php echo $deptId; ?>" data-route-label="<?php echo htmlspecialchars(strtolower($dept['division_name']), ENT_QUOTES, 'UTF-8'); ?>">
-                                <input
-                                    class="form-check-input"
-                                    type="checkbox"
-                                    id="delegate_department_<?php echo $deptId; ?>"
-                                    name="delegate_department_ids[]"
-                                    value="<?php echo $deptId; ?>"
-                                    <?php echo in_array($deptId, $selectedDelegateDepartmentIds, true) ? 'checked' : ''; ?>
-                                >
-                                <span><?php echo htmlspecialchars($dept['division_name']); ?></span>
-                            </label>
-                        <?php endforeach; ?>
-                    <?php else: ?>
-                        <div class="text-muted small">No child divisions are assigned to your department.</div>
-                    <?php endif; ?>
-                    <div class="route-empty-state d-none" data-route-empty>No divisions match your search.</div>
-                </div>
-                <div class="form-text">Select only your department's own child division for internal routing.</div>
-                <?php if (!empty($errors['delegate_department_ids'])): ?><div class="invalid-feedback d-block"><?php echo htmlspecialchars($errors['delegate_department_ids']); ?></div><?php endif; ?>
-            </div>
-        <?php else: ?>
-            <div class="col-lg-4">
-                <label class="form-label fw-semibold">Target Staff</label>
-                <div class="route-search-wrap">
-                    <input
-                        type="search"
-                        class="form-control route-search-input"
-                        placeholder="Search staff"
-                        aria-label="Search staff"
-                        data-route-search-target="staff-recipient-list"
-                    >
-                </div>
-                <div class="route-checkbox-group" id="staff-recipient-list" role="group" aria-label="Target Staff">
-                    <?php if (!empty($divisionStaff)): ?>
-                        <?php foreach ($divisionStaff as $staff): ?>
-                            <?php
-                                $staffId = (int) $staff['id'];
-                                $staffName = trim(($staff['firstname'] ?? '') . ' ' . (!empty($staff['middle_initial']) ? $staff['middle_initial'] . '. ' : '') . ($staff['lastname'] ?? ''));
-                            ?>
-                            <label class="route-checkbox-item" for="assigned_staff_<?php echo $staffId; ?>" data-route-label="<?php echo htmlspecialchars(strtolower($staffName), ENT_QUOTES, 'UTF-8'); ?>">
-                                <input
-                                    class="form-check-input"
-                                    type="checkbox"
-                                    id="assigned_staff_<?php echo $staffId; ?>"
-                                    name="assigned_staff_ids[]"
-                                    value="<?php echo $staffId; ?>"
-                                    <?php echo in_array($staffId, $selectedStaffIds, true) ? 'checked' : ''; ?>
-                                >
-                                <span><?php echo htmlspecialchars($staffName); ?></span>
-                            </label>
-                        <?php endforeach; ?>
-                    <?php else: ?>
-                        <div class="text-muted small">No active staff are assigned to your division.</div>
-                    <?php endif; ?>
-                    <div class="route-empty-state d-none" data-route-empty>No staff match your search.</div>
-                </div>
-                <div class="form-text">Select one or more staff members under your division.</div>
-                <?php if (!empty($errors['assigned_staff_ids'])): ?><div class="invalid-feedback d-block"><?php echo htmlspecialchars($errors['assigned_staff_ids']); ?></div><?php endif; ?>
-            </div>
-        <?php endif; ?>
-        <div class="col-12">
-            <label class="form-label fw-semibold" for="attachment">Attachment</label>
-            <input type="file" id="attachment" name="attachment" class="form-control <?php echo !empty($errors['attachment']) ? 'is-invalid' : ''; ?>" accept=".pdf,.jpg,.jpeg,.png,.gif,.webp,application/pdf,image/jpeg,image/png,image/gif,image/webp">
-            <?php if ($showAttachmentHint): ?>
-                <div class="form-text">Leave this blank to keep the current file attached.</div>
-            <?php else: ?>
-                <div class="form-text">Accepted formats: PDF, JPG, PNG, GIF, and WEBP. Maximum size: <?php echo (int) MAX_ATTACHMENT_SIZE_MB; ?> MB.</div>
-            <?php endif; ?>
-            <?php if (!empty($errors['attachment'])): ?><div class="invalid-feedback d-block"><?php echo htmlspecialchars($errors['attachment']); ?></div><?php endif; ?>
-        </div>
+        </section>
     </div>
-    <div class="d-flex flex-wrap gap-3 mt-4 pt-2">
-        <button type="submit" class="btn btn-primary"><?php echo htmlspecialchars($submitLabel); ?></button>
-        <a href="<?php echo $cancelUrl; ?>" class="btn btn-outline-secondary">Cancel</a>
-    </div>
+    <section class="dts-section" aria-labelledby="edit-attachment-heading">
+        <?php $uiSection=['id'=>'edit-attachment-heading','number'=>'03','title'=>'Attachment']; require APPROOT . '/views/components/section_header.php'; ?>
+        <?php $uiUpload=['id'=>'attachment','name'=>'attachment','label'=>'Attachment','accept'=>'.pdf,.jpg,.jpeg,.png,.gif,.webp,application/pdf,image/jpeg,image/png,image/gif,image/webp','formats'=>'PDF, JPG, PNG, GIF, WEBP','extensions'=>'pdf,jpg,jpeg,png,gif,webp','max_bytes'=>MAX_ATTACHMENT_SIZE_BYTES,'hint'=>!empty($showAttachmentHint)?'Leave this blank to keep the current file attached.':'','error'=>$errors['attachment'] ?? '']; require APPROOT . '/views/components/upload.php'; ?>
+    </section>
+    <?php $uiActions=['submit_label'=>$submitLabel ?? 'Save Document','cancel_url'=>$cancelUrl]; require APPROOT . '/views/components/form_actions.php'; ?>
 </form>
-
-<script>
-document.addEventListener('DOMContentLoaded', function () {
-    document.querySelectorAll('.route-search-input').forEach(function (input) {
-        var targetId = input.getAttribute('data-route-search-target');
-        var group = targetId ? document.getElementById(targetId) : null;
-
-        if (!group) {
-            return;
-        }
-
-        var items = Array.prototype.slice.call(group.querySelectorAll('.route-checkbox-item'));
-        var emptyState = group.querySelector('[data-route-empty]');
-
-        var applyFilter = function () {
-            var query = input.value.trim().toLowerCase();
-            var visibleCount = 0;
-
-            items.forEach(function (item) {
-                var label = item.getAttribute('data-route-label') || '';
-                var matches = query === '' || label.indexOf(query) !== -1;
-                item.classList.toggle('d-none', !matches);
-                if (matches) {
-                    visibleCount++;
-                }
-            });
-
-            if (emptyState) {
-                emptyState.classList.toggle('d-none', visibleCount !== 0);
-            }
-        };
-
-        input.addEventListener('input', applyFilter);
-        applyFilter();
-    });
-});
-</script>

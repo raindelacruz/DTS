@@ -12,7 +12,8 @@ $selectionValues = array_map('strval', $uiSelection['selected'] ?? []);
             <input type="search" class="form-control" id="<?php echo dtsUiEscape($selectionId); ?>-search" aria-label="Search <?php echo dtsUiEscape($uiSelection['label'] ?? 'recipients'); ?>" placeholder="Search recipients" data-dts-selection-search hidden>
             <div class="dts-selection-tools"><span role="status" data-dts-selection-count></span><button type="button" class="dts-link-button" data-dts-selection-clear hidden>Clear selection</button></div>
             <div class="dts-selection-options" role="group" aria-labelledby="<?php echo dtsUiEscape($selectionId); ?>-label">
-                <?php foreach (($uiSelection['options'] ?? []) as $optionIndex => $option): ?>
+                <?php $selectionGroup = null; foreach (($uiSelection['options'] ?? []) as $optionIndex => $option): ?>
+                    <?php if (isset($option['group']) && $option['group'] !== $selectionGroup): $selectionGroup = $option['group']; ?><div class="dts-selection-heading"><?php echo dtsUiEscape($selectionGroup); ?></div><?php endif; ?>
                     <label class="dts-selection-option"><input class="form-check-input" type="checkbox" name="<?php echo dtsUiFieldName($uiSelection['name']); ?>" value="<?php echo dtsUiEscape($option['value']); ?>"<?php echo in_array((string) $option['value'], $selectionValues, true) ? ' checked' : ''; ?>><span><?php echo dtsUiEscape($option['label']); ?></span></label>
                 <?php endforeach; ?>
                 <div role="status" data-dts-selection-empty hidden><?php echo empty($uiSelection['options']) ? 'No eligible recipients available.' : 'No recipients match your search.'; ?></div>

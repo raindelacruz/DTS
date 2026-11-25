@@ -5,8 +5,8 @@
 | Phase | Scope | State |
 | --- | --- | --- |
 | 0 | Repository assessment, inventory, accepted design extraction, wireframes and risk plan | Approved |
-| 1 | Shared tokens/components/application shell and regression testing | Implemented; awaiting review |
-| 2 | Dashboard and document management | Requires explicit approval |
+| 1 | Shared tokens/components/application shell and regression testing | Approved; d80faa5 |
+| 2 | Dashboard and document management | Implemented; awaiting review |
 | 3 | Department Action Slip presentation | Requires explicit approval |
 | 4 | Existing user/department administrative interfaces | Requires explicit approval |
 | 5 | Existing profile/authentication/verification/error interfaces; reporting only if an existing applicable interface is found | Requires explicit approval |
@@ -18,9 +18,11 @@ Modified: shared header/footer and token location in dts-ui.css. Added: dts-lega
 
 No controllers, models, routes, database schemas, security policies or operational module view bodies changed. The accepted Create form/script remain unchanged. Inline legacy shared CSS and pagination were relocated without rewriting. The existing font and Bootstrap resources are retained; no dependencies were installed.
 
-## Future phases
+## Phase 2 changes
 
-Phase 2: adapt Edit and Forward to shared components, align existing list filters/tables, restructure document details and history while retaining all fields/actions. Dashboard retains the four existing calculations; new metrics are out of scope.
+Dashboard, Documents, Incoming, Outgoing, Edit, Forward and Document Details now use the shared presentation system. Create retains its approved implementation. See DTS-PHASE2-RESULTS.md for contracts, responsive evidence, limitations and rollback. Phase 3 remains gated on explicit approval.
+
+## Future phases
 
 Phase 3: preserve Pending Action By, parallel assignments and target-specific completion/return decisions while standardizing the three existing views and embedded forms.
 

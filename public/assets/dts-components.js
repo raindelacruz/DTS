@@ -26,6 +26,14 @@
             const query = search.value.trim().toLocaleLowerCase();
             options.forEach(option => { option.hidden = !option.textContent.toLocaleLowerCase().includes(query); });
             empty.hidden = options.some(option => !option.hidden);
+            root.querySelectorAll('.dts-selection-heading').forEach(heading => {
+                let next = heading.nextElementSibling, visible = false;
+                while (next && !next.classList.contains('dts-selection-heading')) {
+                    if (next.classList.contains('dts-selection-option') && !next.hidden) visible = true;
+                    next = next.nextElementSibling;
+                }
+                heading.hidden = !visible;
+            });
         }
         function render() {
             const chosen = inputs.filter(input => input.checked);
@@ -121,7 +129,8 @@
             if (pending) { event.preventDefault(); return; }
             if (event.defaultPrevented) return;
             pending = true;
-            queueMicrotask(() => {
+            // A task boundary also covers handlers registered after this listener.
+            setTimeout(() => {
                 if (event.defaultPrevented) { pending = false; return; }
                 root.setAttribute('aria-busy', 'true');
                 submitters = [...root.querySelectorAll('button[type=submit],input[type=submit]')].map(button => ({ button, disabled:button.disabled }));
@@ -131,7 +140,7 @@
                     button.setAttribute('aria-disabled', 'true');
                 });
                 if (status) status.textContent = 'Submitting. Please wait…';
-            });
+            }, 0);
         });
         root.addEventListener('click', event => {
             if (pending && event.target.closest('button[type=submit],input[type=submit]')) event.preventDefault();
@@ -163,7 +172,7 @@
             }
         });
         const summary = root.querySelector('[data-dts-error-summary]');
-        if (summary) summary.focus();
+        if (summary) (root.querySelector('[aria-invalid="true"], .is-invalid') || summary).focus();
         root.querySelectorAll('[data-dts-error-summary] a[href^="#"]').forEach(link => link.addEventListener('click', event => {
             const field = document.getElementById(link.getAttribute('href').slice(1));
             if (field) { event.preventDefault(); field.focus(); field.scrollIntoView({ block:'center' }); }

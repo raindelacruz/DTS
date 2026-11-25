@@ -1,5 +1,17 @@
 # DTS UI/UX changelog
 
+## 25 November 2026 — Phase 2
+
+- Standardized Dashboard's four existing metrics and document list filters/tables without changing their source calculations or GET contracts.
+- Made document titles direct links while retaining existing row actions.
+- Adapted Edit and Forward to shared sections, grouped recipient selection, reference search, upload feedback and form actions.
+- Reorganized Document Details into metadata/routing/history and an authorized action column; added an in-page Actions link and retained original workflow guards, forms, confirmation prompts and attachments.
+- Scoped module assets to these screens; accepted Create form, engine and baseline styles remain byte-identical.
+- Fixed shared submit progress to wait for later synchronous validation/confirmation handlers; invalid delegation remains usable.
+- Added 57 role/state form-contract comparisons, escaping/count checks, synthetic review fixtures and desktop/mobile screenshots.
+- Completed 54 passing tests, five isolated-database skips, 103 PHP syntax checks and five JavaScript syntax checks. No database or operational records changed.
+- Phase 3 requires explicit approval.
+
 ## 25 November 2026 — Phase 1
 
 - Created feature/dts-systemwide-uiux without discarding existing modifications.

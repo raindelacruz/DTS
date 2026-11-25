@@ -24,6 +24,8 @@
     <link href="<?php echo URLROOT; ?>/assets/dts-tokens.css" rel="stylesheet">
     <link href="<?php echo URLROOT; ?>/assets/dts-ui.css" rel="stylesheet">
     <link href="<?php echo URLROOT; ?>/assets/dts-components.css" rel="stylesheet">
+    <?php if (in_array($dtsModule ?? '', ['documents', 'dashboard'], true)): ?><link href="<?php echo URLROOT; ?>/assets/dts-documents.css" rel="stylesheet"><?php endif; ?>
+    <?php if (!empty($dtsDocumentDetail)): ?><link href="<?php echo URLROOT; ?>/assets/dts-document-details.css" rel="stylesheet"><?php endif; ?>
 </head>
 <body class="dts-app <?php echo !empty($enhancedDocumentCreate) ? 'dts-create-page' : ''; ?>">
 <a href="#dts-content" class="dts-skip-link">Skip to main content</a>

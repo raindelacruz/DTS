@@ -1,4 +1,6 @@
-# DTS Phase 1 regression results
+# DTS UI/UX regression results
+
+Phase 2 results are recorded in [DTS-PHASE2-RESULTS.md](DTS-PHASE2-RESULTS.md): 54 passing tests, five isolated-database skips, 57 role/state contract cases, 103 PHP syntax checks, five JavaScript syntax checks, responsive reviews and screenshots. The Phase 1 results below remain historical evidence.
 
 Date: 25 November 2026. Browser tests used synthetic CLI-rendered HTML; no authenticated operational records were created.
 

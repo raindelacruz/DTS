@@ -1,0 +1,560 @@
+{
+    "baseline_commit": "d80faa5",
+    "cases": {
+        "admin:draft": {
+            "forms": "084a2db6ec878a7d800257ab3724495901a712d1f4fc303fa07fc489b812a988",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/edit/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "admin:released": {
+            "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "admin:thru": {
+            "forms": "e5aafae7ea6f097a57e6128cb83674b33f6fc5890be7ba44d66f9e933afe507b",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "admin:cc": {
+            "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "admin:manager-receive": {
+            "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "admin:correct": {
+            "forms": "e68a0c2108ee0e8b81683c42194cdd09455350cddabd3e20d3baf5d6a089241d",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "admin:return": {
+            "forms": "d290305fc04432f68e4df7fd898bb3411c9f170b3b508c0ba4ee22852f95c08b",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "admin:delegate": {
+            "forms": "63e9906b4bbe445f0c9b61e824bfb31a1e0f3da031a42b2a0c098ba541163ccc",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "admin:manager-action": {
+            "forms": "0aed95349a29606ab6de5bdcdb5f410836ed3080a8c20386a159085a7bc37350",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "admin:staff-action": {
+            "forms": "e31ce0e563b4b8cfc552af7f180d93138ea4bbadbd56c89078b68fea3591e40b",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "admin:review": {
+            "forms": "8c0eda64cba397664f62d44160f3f3590476ca8a4b9de1a67dbfee8bdb459c7d",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "admin:forward": {
+            "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "manager:draft": {
+            "forms": "c1cbd8e526706d5439d7c6473fbbcf30b946d714b7717a10d5d36be54a20692c",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/edit/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "manager:released": {
+            "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "manager:thru": {
+            "forms": "436efebdc3c7dcb4cade51060abcf0d2c95e8213e92a5d45b55137baed73cb8e",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "manager:cc": {
+            "forms": "e240e5ba6f7bed0b2a81a0b07281d2fb0cb4fcac4e06f52013a85d15178dfbe7",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "manager:manager-receive": {
+            "forms": "1241a371c09e363ffcf6e5ee8669ca49f14c1811668a9e5c5d73c524be639647",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "manager:correct": {
+            "forms": "e68a0c2108ee0e8b81683c42194cdd09455350cddabd3e20d3baf5d6a089241d",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "manager:return": {
+            "forms": "d290305fc04432f68e4df7fd898bb3411c9f170b3b508c0ba4ee22852f95c08b",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "manager:delegate": {
+            "forms": "63e9906b4bbe445f0c9b61e824bfb31a1e0f3da031a42b2a0c098ba541163ccc",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "manager:manager-action": {
+            "forms": "0aed95349a29606ab6de5bdcdb5f410836ed3080a8c20386a159085a7bc37350",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "manager:staff-action": {
+            "forms": "e31ce0e563b4b8cfc552af7f180d93138ea4bbadbd56c89078b68fea3591e40b",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "manager:review": {
+            "forms": "8c0eda64cba397664f62d44160f3f3590476ca8a4b9de1a67dbfee8bdb459c7d",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "manager:forward": {
+            "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/forward/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "staff:draft": {
+            "forms": "084a2db6ec878a7d800257ab3724495901a712d1f4fc303fa07fc489b812a988",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/edit/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "staff:released": {
+            "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "staff:thru": {
+            "forms": "e5aafae7ea6f097a57e6128cb83674b33f6fc5890be7ba44d66f9e933afe507b",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "staff:cc": {
+            "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "staff:manager-receive": {
+            "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "staff:correct": {
+            "forms": "e68a0c2108ee0e8b81683c42194cdd09455350cddabd3e20d3baf5d6a089241d",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "staff:return": {
+            "forms": "d290305fc04432f68e4df7fd898bb3411c9f170b3b508c0ba4ee22852f95c08b",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "staff:delegate": {
+            "forms": "63e9906b4bbe445f0c9b61e824bfb31a1e0f3da031a42b2a0c098ba541163ccc",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "staff:manager-action": {
+            "forms": "0aed95349a29606ab6de5bdcdb5f410836ed3080a8c20386a159085a7bc37350",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "staff:staff-action": {
+            "forms": "e31ce0e563b4b8cfc552af7f180d93138ea4bbadbd56c89078b68fea3591e40b",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "staff:review": {
+            "forms": "8c0eda64cba397664f62d44160f3f3590476ca8a4b9de1a67dbfee8bdb459c7d",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "staff:forward": {
+            "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "custodian:draft": {
+            "forms": "084a2db6ec878a7d800257ab3724495901a712d1f4fc303fa07fc489b812a988",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/edit/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "custodian:released": {
+            "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "custodian:thru": {
+            "forms": "e5aafae7ea6f097a57e6128cb83674b33f6fc5890be7ba44d66f9e933afe507b",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "custodian:cc": {
+            "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "custodian:manager-receive": {
+            "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "custodian:correct": {
+            "forms": "e68a0c2108ee0e8b81683c42194cdd09455350cddabd3e20d3baf5d6a089241d",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "custodian:return": {
+            "forms": "d290305fc04432f68e4df7fd898bb3411c9f170b3b508c0ba4ee22852f95c08b",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "custodian:delegate": {
+            "forms": "63e9906b4bbe445f0c9b61e824bfb31a1e0f3da031a42b2a0c098ba541163ccc",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "custodian:manager-action": {
+            "forms": "0aed95349a29606ab6de5bdcdb5f410836ed3080a8c20386a159085a7bc37350",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "custodian:staff-action": {
+            "forms": "e31ce0e563b4b8cfc552af7f180d93138ea4bbadbd56c89078b68fea3591e40b",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "custodian:review": {
+            "forms": "8c0eda64cba397664f62d44160f3f3590476ca8a4b9de1a67dbfee8bdb459c7d",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "custodian:forward": {
+            "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "history": "1732f4940a5a896c5396b61dd5a853b4dd118d2a5bbfc5c95803cce96f345dbf",
+            "links": [
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/102",
+                "http://localhost/DTS/public/documents/attachment/101",
+                "http://localhost/DTS/public/documents/internalAssignmentAttachment/101/output.pdf"
+            ]
+        },
+        "staff:documents/edit.php": {
+            "forms": "72e8bfbe7092715b0e0faf3f78515a3d8b7cd2f179a8e6044e45e6bd09fee23b",
+            "history": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "links": [
+                "http://localhost/DTS/public/documents/show/101"
+            ]
+        },
+        "staff:documents/forward.php": {
+            "forms": "a0db9502ad8eec0d305898d1b55eeeac23e6d43906698be52253e26060cb2eec",
+            "history": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "links": [
+                "http://localhost/DTS/public/documents/show/101"
+            ]
+        },
+        "manager:documents/edit.php": {
+            "forms": "cc3914124c30ca97223ac17d3293e358a6f6c7412b3e76e40522d5cfc82e19bc",
+            "history": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "links": [
+                "http://localhost/DTS/public/documents/show/101"
+            ]
+        },
+        "manager:documents/forward.php": {
+            "forms": "a0db9502ad8eec0d305898d1b55eeeac23e6d43906698be52253e26060cb2eec",
+            "history": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "links": [
+                "http://localhost/DTS/public/documents/show/101"
+            ]
+        },
+        "custodian:documents/edit.php": {
+            "forms": "42bf9570eee0aefa7ecbb142fc79d0af7537e9fb82804116d2058299ed667cdb",
+            "history": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "links": [
+                "http://localhost/DTS/public/documents/show/101"
+            ]
+        },
+        "custodian:documents/forward.php": {
+            "forms": "a0db9502ad8eec0d305898d1b55eeeac23e6d43906698be52253e26060cb2eec",
+            "history": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "links": [
+                "http://localhost/DTS/public/documents/show/101"
+            ]
+        },
+        "documents/index.php": {
+            "forms": "b9385039e3aa0ae0a80b9ff95ea797df724d2e14000e8545e4953ba33e71da9f",
+            "history": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "links": [
+                "http://localhost/DTS/public/documents/create",
+                "http://localhost/DTS/public/documents",
+                "http://localhost/DTS/public/documents/show/101",
+                "?keyword=sample&status=Released&type=Memorandum&date_from=2026-11-01&date_to=2026-11-25&page=2"
+            ]
+        },
+        "documents/incoming.php": {
+            "forms": "f8eac37145407a4ed2d73ff979e5cdbbaf4098176a1c2f97910f3f34f3f4d5ca",
+            "history": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "links": [
+                "http://localhost/DTS/public/documents/incoming",
+                "http://localhost/DTS/public/documents/show/101",
+                "?keyword=sample&status=Released&type=Memorandum&date_from=2026-11-01&date_to=2026-11-25&page=2"
+            ]
+        },
+        "documents/outgoing.php": {
+            "forms": "b9385039e3aa0ae0a80b9ff95ea797df724d2e14000e8545e4953ba33e71da9f",
+            "history": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "links": [
+                "http://localhost/DTS/public/documents/outgoing",
+                "http://localhost/DTS/public/documents/show/101",
+                "?keyword=sample&status=Released&type=Memorandum&date_from=2026-11-01&date_to=2026-11-25&page=2"
+            ]
+        }
+    }
+}

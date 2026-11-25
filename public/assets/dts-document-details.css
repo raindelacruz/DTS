@@ -1,0 +1,35 @@
+    [data-document-staff-delegate-form] {
+        position: relative;
+        z-index: 30;
+    }
+    [data-document-staff-delegate-form]:has(.route-multiselect-menu:not(.d-none)) {
+        z-index: 1400;
+    }
+    .route-multiselect {
+        position: relative;
+    }
+    .route-multiselect-toggle {
+        white-space: normal;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    .route-multiselect.is-open {
+        z-index: 1450;
+    }
+    .route-multiselect-menu {
+        position: absolute;
+        z-index: 1450;
+        top: calc(100% + 0.35rem);
+        left: 0;
+        right: 0;
+        padding: 0.65rem;
+        border: 1px solid var(--dts-border);
+        border-radius: var(--dts-radius-control);
+        background: var(--dts-surface);
+        box-shadow: var(--dts-shadow-popover);
+    }
+    .document-staff-multiselect .route-multiselect-options {
+        max-height: 9.9rem;
+        padding: 0.45rem;
+        overflow-y: auto;
+    }
