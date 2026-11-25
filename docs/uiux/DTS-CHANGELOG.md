@@ -1,5 +1,15 @@
 # DTS UI/UX changelog
 
+## 25 November 2026 — Phase 4
+
+- Standardized the five existing user/department administrative views using shared headers, sections, statuses, feedback and a conditionally loaded administration stylesheet.
+- Added direct account/department name links, accessible filter/row input labels, a local access-history link and department-specific error summaries.
+- Placed MFA recovery beneath account details while retaining all separate protected submissions and the unchanged administrator identity helper. Protected forms remain outside generic form snapshots/progress handling.
+- Preserved department/division/unit codes, relationships, disabled unit release labels, table pagination and native external form associations. Department forms opt into existing submit/error helpers; only Add Department opts into the unsaved warning.
+- Added 78 baseline contract cases and escaping/association checks. Full suite: 58 passed, zero failed, five isolated-database skips. All 60 responsive checks passed; saved ten desktop before/after and two mobile review images.
+- Existing Create Document, backend/security code and unrelated Pending Action By work remain unchanged. No operational mutations or deployment performed.
+- Phase 5 requires explicit approval.
+
 ## 25 November 2026 — Phase 3
 
 - Standardized the Department Action Slip list, New/Draft form and details using the approved shared headers, tokens, statuses, sections, feedback, uploads and form actions.

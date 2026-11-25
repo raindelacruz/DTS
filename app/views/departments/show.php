@@ -1,4 +1,4 @@
-<?php require_once APPROOT . '/views/layout/header.php'; ?>
+<?php $dtsModule = 'administration'; require_once APPROOT . '/views/layout/header.php'; ?>
 <?php
 $department = $data['department'];
 $edit = $data['department_form'];
@@ -8,21 +8,15 @@ $unitForms = $data['unit_forms'] ?? [];
 $fieldClass = function ($errors, $field) { return isset($errors[$field]) ? ' is-invalid' : ''; };
 ?>
 
-<div class="page-hero">
-    <div>
-        <h1 class="section-title"><?php echo htmlspecialchars($department['department_name']); ?></h1>
-        <div class="text-muted mt-1">Department details and divisions</div>
-    </div>
-    <a href="<?php echo URLROOT; ?>/departments" class="btn btn-outline-secondary">Back to Departments</a>
-</div>
+<?php $uiHeader=['title'=>$department['department_name'],'description'=>'Department details, divisions and units.','breadcrumbs'=>[['label'=>'Department Management','url'=>URLROOT.'/departments'],['label'=>$department['department_name']]],'actions'=>[['label'=>'Divisions','url'=>'#admin-divisions'],['label'=>'Back to Departments','url'=>URLROOT.'/departments']]]; require APPROOT.'/views/components/page_header.php'; ?>
+<div class="dts-administration dts-admin-offices">
 
-<?php if (!empty($edit['message'])): ?><div class="alert alert-danger app-card border-0 mb-4"><?php echo htmlspecialchars($edit['message']); ?></div><?php endif; ?>
-<?php if (!empty($add['message'])): ?><div class="alert alert-danger app-card border-0 mb-4"><?php echo htmlspecialchars($add['message']); ?></div><?php endif; ?>
 
-<div class="app-card p-4 mb-4">
-    <div class="text-muted small text-uppercase fw-semibold mb-3">Edit Department</div>
-    <form method="POST" action="<?php echo URLROOT; ?>/departments/update/<?php echo (int) $department['id']; ?>">
-        <?php echo csrfInput(); ?>
+
+<div class="dts-section">
+    <h2 class="dts-section-title">Edit Department</h2>
+    <form data-dts-form method="POST" action="<?php echo URLROOT; ?>/departments/update/<?php echo (int) $department['id']; ?>">
+        <?php echo csrfInput(); $adminFeedbackForm=$edit; $adminFeedbackPrefix='department_'; require APPROOT.'/views/departments/_feedback.php'; ?>
         <div class="row g-3">
             <?php foreach ([
                 'department_name' => 'Department', 'division_name' => 'Primary Office / Unit',
@@ -39,24 +33,24 @@ $fieldClass = function ($errors, $field) { return isset($errors[$field]) ? ' is-
     </form>
 </div>
 
-<div class="app-card p-4 mb-4">
+<div class="dts-section">
     <div class="d-flex justify-content-between align-items-center mb-3">
-        <div class="text-muted small text-uppercase fw-semibold">Divisions</div>
+        <h2 class="dts-section-title" id="admin-divisions">Divisions</h2>
         <span class="badge-soft"><?php echo count($data['divisions']); ?> division(s)</span>
     </div>
-    <div class="table-responsive">
-        <table class="table table-modern align-middle mb-0" data-client-pagination="true">
+    <div class="table-responsive" tabindex="0" role="region" aria-label="Records; scroll to view all columns">
+        <table class="table table-modern align-middle mb-0 dts-admin-office-table" data-client-pagination="true">
             <thead><tr><th>Division</th><th>Code</th><th>Email</th><th>Units</th><th class="text-end">Action</th></tr></thead>
             <tbody>
             <?php if ($data['divisions']): foreach ($data['divisions'] as $division): ?>
                 <?php $divisionFormId = 'division_form_' . (int) $division['id']; ?>
                 <tr>
-                    <td><input class="form-control" form="<?php echo $divisionFormId; ?>" name="division_name" value="<?php echo htmlspecialchars($division['division_name']); ?>" required></td>
-                    <td><input class="form-control" form="<?php echo $divisionFormId; ?>" name="code" value="<?php echo htmlspecialchars($division['code']); ?>" required></td>
-                    <td><input class="form-control" form="<?php echo $divisionFormId; ?>" type="email" name="email" value="<?php echo htmlspecialchars($division['email']); ?>" required></td>
+                    <td><input class="form-control" form="<?php echo $divisionFormId; ?>" name="division_name" aria-label="Division name: <?php echo htmlspecialchars($division['division_name'], ENT_QUOTES, 'UTF-8'); ?>" value="<?php echo htmlspecialchars($division['division_name']); ?>" required></td>
+                    <td><input class="form-control" form="<?php echo $divisionFormId; ?>" name="code" aria-label="Division code: <?php echo htmlspecialchars($division['division_name'], ENT_QUOTES, 'UTF-8'); ?>" value="<?php echo htmlspecialchars($division['code']); ?>" required></td>
+                    <td><input class="form-control" form="<?php echo $divisionFormId; ?>" type="email" name="email" aria-label="Division email: <?php echo htmlspecialchars($division['division_name'], ENT_QUOTES, 'UTF-8'); ?>" value="<?php echo htmlspecialchars($division['email']); ?>" required></td>
                     <td><span class="badge-soft"><?php echo count($unitsByDivision[(int) $division['id']] ?? []); ?> unit(s)</span></td>
                     <td class="text-end">
-                        <form id="<?php echo $divisionFormId; ?>" method="POST" action="<?php echo URLROOT; ?>/departments/updateDivision/<?php echo (int) $division['id']; ?>">
+                        <form data-dts-form id="<?php echo $divisionFormId; ?>" method="POST" action="<?php echo URLROOT; ?>/departments/updateDivision/<?php echo (int) $division['id']; ?>">
                             <?php echo csrfInput(); ?>
                             <input type="hidden" name="parent_id" value="<?php echo (int) $department['id']; ?>">
                             <button class="btn btn-sm btn-outline-primary" type="submit">Save</button>
@@ -77,30 +71,30 @@ $fieldClass = function ($errors, $field) { return isset($errors[$field]) ? ' is-
     $unitAdd = $unitForms[$divisionId] ?? ['values' => [], 'errors' => [], 'message' => ''];
     $units = $unitsByDivision[$divisionId] ?? [];
     ?>
-    <div class="app-card p-4 mb-4">
+    <div class="dts-section">
         <div class="d-flex justify-content-between align-items-center mb-3">
             <div>
-                <div class="text-muted small text-uppercase fw-semibold">Units</div>
+                <h2 class="dts-section-title">Units</h2>
                 <div class="fw-bold"><?php echo htmlspecialchars($division['division_name']); ?></div>
             </div>
             <span class="badge-soft"><?php echo count($units); ?> unit(s)</span>
         </div>
 
-        <?php if (!empty($unitAdd['message'])): ?><div class="alert alert-danger mb-3"><?php echo htmlspecialchars($unitAdd['message']); ?></div><?php endif; ?>
 
-        <div class="table-responsive mb-3">
-            <table class="table table-modern align-middle mb-0">
+
+        <div class="table-responsive mb-3" tabindex="0" role="region" aria-label="Units; scroll to view all columns">
+            <table class="table table-modern align-middle mb-0 dts-admin-office-table">
                 <thead><tr><th>Unit</th><th>Code</th><th>Email</th><th>Release</th><th class="text-end">Action</th></tr></thead>
                 <tbody>
                     <?php if ($units): foreach ($units as $unit): ?>
                         <?php $unitFormId = 'unit_form_' . (int) $unit['id']; ?>
                         <tr>
-                            <td><input class="form-control" form="<?php echo $unitFormId; ?>" name="division_name" value="<?php echo htmlspecialchars($unit['division_name']); ?>" required></td>
-                            <td><input class="form-control" form="<?php echo $unitFormId; ?>" name="code" value="<?php echo htmlspecialchars($unit['code']); ?>" required></td>
-                            <td><input class="form-control" form="<?php echo $unitFormId; ?>" type="email" name="email" value="<?php echo htmlspecialchars($unit['email']); ?>" required></td>
-                            <td><span class="badge-soft" style="background:#fee2e2; color:#991b1b;">Disabled</span></td>
+                            <td><input class="form-control" form="<?php echo $unitFormId; ?>" name="division_name" aria-label="Unit name: <?php echo htmlspecialchars($unit['division_name'], ENT_QUOTES, 'UTF-8'); ?>" value="<?php echo htmlspecialchars($unit['division_name']); ?>" required></td>
+                            <td><input class="form-control" form="<?php echo $unitFormId; ?>" name="code" aria-label="Unit code: <?php echo htmlspecialchars($unit['division_name'], ENT_QUOTES, 'UTF-8'); ?>" value="<?php echo htmlspecialchars($unit['code']); ?>" required></td>
+                            <td><input class="form-control" form="<?php echo $unitFormId; ?>" type="email" name="email" aria-label="Unit email: <?php echo htmlspecialchars($unit['division_name'], ENT_QUOTES, 'UTF-8'); ?>" value="<?php echo htmlspecialchars($unit['email']); ?>" required></td>
+                            <td><?php $uiStatus=['label'=>'Disabled','tone'=>'error']; require APPROOT.'/views/components/status.php'; ?></td>
                             <td class="text-end">
-                                <form id="<?php echo $unitFormId; ?>" method="POST" action="<?php echo URLROOT; ?>/departments/updateUnit/<?php echo (int) $unit['id']; ?>">
+                                <form data-dts-form id="<?php echo $unitFormId; ?>" method="POST" action="<?php echo URLROOT; ?>/departments/updateUnit/<?php echo (int) $unit['id']; ?>">
                                     <?php echo csrfInput(); ?>
                                     <input type="hidden" name="division_id" value="<?php echo $divisionId; ?>">
                                     <button class="btn btn-sm btn-outline-primary" type="submit">Save</button>
@@ -114,8 +108,8 @@ $fieldClass = function ($errors, $field) { return isset($errors[$field]) ? ' is-
             </table>
         </div>
 
-        <form method="POST" action="<?php echo URLROOT; ?>/departments/addUnit/<?php echo $divisionId; ?>">
-            <?php echo csrfInput(); ?>
+        <form data-dts-form method="POST" action="<?php echo URLROOT; ?>/departments/addUnit/<?php echo $divisionId; ?>">
+            <?php echo csrfInput(); $adminFeedbackForm=$unitAdd; $adminFeedbackPrefix='new_unit_'.$divisionId.'_'; require APPROOT.'/views/departments/_feedback.php'; ?>
             <div class="row g-3 align-items-end">
                 <?php foreach (['division_name' => 'Unit', 'code' => 'Code', 'email' => 'Email'] as $field => $label): ?>
                     <div class="<?php echo $field === 'division_name' ? 'col-lg-5' : ($field === 'code' ? 'col-lg-2' : 'col-lg-3'); ?>">
@@ -130,10 +124,10 @@ $fieldClass = function ($errors, $field) { return isset($errors[$field]) ? ' is-
     </div>
 <?php endforeach; ?>
 
-<div class="app-card p-4">
-    <div class="text-muted small text-uppercase fw-semibold mb-3">Add Division</div>
-    <form method="POST" action="<?php echo URLROOT; ?>/departments/addDivision/<?php echo (int) $department['id']; ?>">
-        <?php echo csrfInput(); ?>
+<div class="dts-section">
+    <h2 class="dts-section-title">Add Division</h2>
+    <form data-dts-form method="POST" action="<?php echo URLROOT; ?>/departments/addDivision/<?php echo (int) $department['id']; ?>">
+        <?php echo csrfInput(); $adminFeedbackForm=$add; $adminFeedbackPrefix='new_'; require APPROOT.'/views/departments/_feedback.php'; ?>
         <div class="row g-3 align-items-end">
             <?php foreach (['division_name' => 'Division', 'code' => 'Code', 'email' => 'Email'] as $field => $label): ?>
                 <div class="<?php echo $field === 'division_name' ? 'col-lg-5' : ($field === 'code' ? 'col-lg-2' : 'col-lg-3'); ?>">
@@ -147,4 +141,5 @@ $fieldClass = function ($errors, $field) { return isset($errors[$field]) ? ' is-
     </form>
 </div>
 
+</div>
 <?php require_once APPROOT . '/views/layout/footer.php'; ?>

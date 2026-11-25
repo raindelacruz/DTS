@@ -1,24 +1,18 @@
-<?php require_once APPROOT . '/views/layout/header.php'; ?>
+<?php $dtsModule = 'administration'; require_once APPROOT . '/views/layout/header.php'; ?>
 <?php
 $form = $data['department_form'];
 $fieldClass = function ($field) use ($form) { return isset($form['errors'][$field]) ? ' is-invalid' : ''; };
 ?>
 
-<div class="page-hero">
-    <div>
-        <h1 class="section-title">Add Department</h1>
-        <div class="text-muted mt-1">Create a department and its primary office or unit</div>
-    </div>
-    <a href="<?php echo URLROOT; ?>/departments" class="btn btn-outline-secondary">Back to Departments</a>
-</div>
+<?php $uiHeader=['title'=>'Add Department','description'=>'Create a department and its primary office or unit.','breadcrumbs'=>[['label'=>'Department Management','url'=>URLROOT.'/departments'],['label'=>'Add Department']],'actions'=>[['label'=>'Back to Departments','url'=>URLROOT.'/departments']]]; require APPROOT.'/views/components/page_header.php'; ?>
+<div class="dts-administration dts-admin-offices">
 
-<?php if (!empty($form['message'])): ?>
-    <div class="alert alert-danger app-card border-0 mb-4"><?php echo htmlspecialchars($form['message']); ?></div>
-<?php endif; ?>
 
-<div class="app-card p-4">
-    <form method="POST" action="<?php echo URLROOT; ?>/departments/store">
-        <?php echo csrfInput(); ?>
+<div class="dts-section dts-admin-create">
+    <form data-dts-form data-dts-unsaved method="POST" action="<?php echo URLROOT; ?>/departments/store">
+        <?php echo csrfInput(); $adminFeedbackForm=$form; $adminFeedbackPrefix=''; require APPROOT.'/views/departments/_feedback.php'; ?>
+        <h2 class="dts-section-title"><span class="dts-admin-step">01</span> Department information</h2>
+        <p class="form-text">All fields are required.</p>
         <div class="row g-3">
             <div class="col-lg-6">
                 <label class="form-label fw-semibold" for="department_name">Department</label>
@@ -42,11 +36,12 @@ $fieldClass = function ($field) use ($form) { return isset($form['errors'][$fiel
                 <?php if (isset($form['errors']['email'])): ?><div class="invalid-feedback"><?php echo htmlspecialchars($form['errors']['email']); ?></div><?php endif; ?>
             </div>
         </div>
-        <div class="d-flex gap-2 mt-4">
+        <div class="dts-form-actions">
             <button class="btn btn-primary" type="submit">Add Department</button>
             <a href="<?php echo URLROOT; ?>/departments" class="btn btn-outline-secondary">Cancel</a>
         </div>
     </form>
 </div>
 
+</div>
 <?php require_once APPROOT . '/views/layout/footer.php'; ?>

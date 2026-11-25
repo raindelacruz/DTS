@@ -32,6 +32,12 @@ The Phase 3 commit is titled `Standardize Department Action Slip interfaces`. Re
 
 The pre-Phase-3 local snapshot is `C:\Users\HUAWEI\.codex\backups\dts-uiux-phase3-20261125`. It contains original module views, layout references, baseline Create assets, unrelated changes, manifest hashes and existing.patch. It is a recovery aid, not an application/database backup. For manual recovery, restore the three Action Slip views and shared layout references together, then remove only unused phase-specific assets/partial/tests if desired. Do not overwrite unrelated Pending Action By work. No database rollback is required.
 
-## Deployment recommendations
+## Phase 4 recovery
 
-Do not deploy directly to production. Review Phase 1, complete remaining staging gates, deploy a consistent set of PHP/CSS/JS files, verify static assets and authentication under the real CSP, and retain the previous release directory. Follow the same phase-scoped recovery process for later phases.
+The Phase 4 commit is titled `Standardize user and department administration interfaces`. Revert only that commit to retain approved Phase 3 ab71afe, Phase 2 d78a713, Phase 1 d80faa5 and accepted Create f2c6cf9. The three unrelated Pending Action By changes remain outside this phase's commit; preserve them during recovery.
+
+The pre-Phase-4 snapshot is `C:\Users\HUAWEI\.codex\backups\dts-uiux-phase4-20261125`. It contains the original five administrative views, profile view, layout references, unchanged administrator identity helper, accepted Create assets, unrelated work, manifest hashes and existing.patch. Restore the five administrative views and conditional header reference together when recovering manually. Remove only unused phase-specific CSS/feedback partial/tests afterward if desired. Do not overwrite auth_helper.php, profile or unrelated work. No database migration, data import or rollback is required.
+
+## Deployment recommendations (all phases)
+
+Do not deploy directly to production. Review completed phases, complete remaining staging gates, deploy a consistent set of PHP/CSS/JS files, verify static assets and authentication under the real CSP, and retain the previous release directory. Follow the same phase-scoped recovery process for later phases.

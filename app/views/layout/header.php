@@ -27,6 +27,7 @@
     <?php if (in_array($dtsModule ?? '', ['documents', 'dashboard'], true)): ?><link href="<?php echo URLROOT; ?>/assets/dts-documents.css" rel="stylesheet"><?php endif; ?>
     <?php if (!empty($dtsDocumentDetail)): ?><link href="<?php echo URLROOT; ?>/assets/dts-document-details.css" rel="stylesheet"><?php endif; ?>
     <?php if (($dtsModule ?? '') === 'action-slips'): ?><link href="<?php echo URLROOT; ?>/assets/dts-action-slips.css" rel="stylesheet"><?php endif; ?>
+    <?php if (($dtsModule ?? '') === 'administration'): ?><link href="<?php echo URLROOT; ?>/assets/dts-administration.css" rel="stylesheet"><?php endif; ?>
 </head>
 <body class="dts-app <?php echo !empty($enhancedDocumentCreate) ? 'dts-create-page' : ''; ?>">
 <a href="#dts-content" class="dts-skip-link">Skip to main content</a>

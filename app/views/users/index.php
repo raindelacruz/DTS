@@ -1,18 +1,16 @@
-<?php require_once APPROOT . '/views/layout/header.php'; ?>
+<?php $dtsModule = 'administration'; require_once APPROOT . '/views/layout/header.php'; ?>
 
 <?php
 $filters = $data['filters'] ?? [];
 ?>
 
-<div class="page-hero">
-    <div><h1 class="section-title">User Management</h1></div>
-</div>
+<?php $uiHeader=['title'=>'User Management','description'=>'Find accounts by name, office or role.']; require APPROOT.'/views/components/page_header.php'; ?>
+<div class="dts-administration dts-admin-users">
+<?php if (!empty($data['success'])): $uiFeedback=['type'=>'success','message'=>$data['success']]; require APPROOT.'/views/components/feedback.php'; endif; ?>
+<?php if (!empty($data['error'])): $uiFeedback=['type'=>'error','message'=>$data['error']]; require APPROOT.'/views/components/feedback.php'; endif; ?>
 
-<?php if (!empty($data['success'])): ?><div class="alert alert-success app-card border-0 mb-4"><?php echo htmlspecialchars($data['success']); ?></div><?php endif; ?>
-<?php if (!empty($data['error'])): ?><div class="alert alert-danger app-card border-0 mb-4"><?php echo htmlspecialchars($data['error']); ?></div><?php endif; ?>
-
-<div class="app-card list-filter-card p-4 mb-4">
-    <form method="GET" action="<?php echo URLROOT; ?>/users" class="row g-3 align-items-end">
+<div class="dts-section dts-admin-filters">
+    <form method="GET" action="<?php echo URLROOT; ?>/users" class="dts-admin-filter-grid">
         <div class="col-lg-4">
             <label for="user_search" class="form-label fw-semibold">Search Name or ID Number</label>
             <input
@@ -54,8 +52,8 @@ $filters = $data['filters'] ?? [];
     </form>
 </div>
 
-<div class="app-card p-4">
-    <div class="table-responsive">
+<div class="dts-section dts-admin-table-card">
+    <div class="table-responsive" tabindex="0" role="region" aria-label="Records; scroll to view all columns">
         <table class="table table-modern align-middle mb-0">
             <thead><tr><th>ID Number</th><th>Name</th><th>Department</th><th>Role</th><th class="text-end">View</th></tr></thead>
             <tbody>
@@ -63,7 +61,7 @@ $filters = $data['filters'] ?? [];
                     <?php foreach ($data['users'] as $user): ?>
                         <tr>
                             <td class="fw-semibold"><?php echo htmlspecialchars($user->id_number); ?></td>
-                            <td><div class="fw-semibold"><?php echo htmlspecialchars(trim($user->firstname . ' ' . $user->lastname)); ?></div></td>
+                            <td><a class="dts-admin-record-link" href="<?php echo URLROOT; ?>/users/show/<?php echo (int) $user->id; ?>"><?php echo htmlspecialchars(trim($user->firstname . ' ' . $user->lastname)); ?></a></td>
                             <td><?php echo htmlspecialchars($user->department_name ?? 'Unassigned'); ?></td>
                             <td><?php echo htmlspecialchars(($data['roles'][$user->role] ?? ucfirst($user->role ?? 'User'))); ?></td>
                             <td class="text-end">
@@ -80,4 +78,5 @@ $filters = $data['filters'] ?? [];
     <?php renderServerPagination($data['pagination'] ?? null); ?>
 </div>
 
+</div>
 <?php require_once APPROOT . '/views/layout/footer.php'; ?>
