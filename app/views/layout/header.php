@@ -518,8 +518,9 @@
             }
         }
     </style>
+    <link href="<?php echo URLROOT; ?>/assets/dts-ui.css" rel="stylesheet">
 </head>
-<body>
+<body class="<?php echo !empty($enhancedDocumentCreate) ? 'dts-create-page' : ''; ?>">
 <div class="app-shell">
     <aside class="app-sidebar offcanvas-lg offcanvas-start" tabindex="-1" id="appSidebar" aria-labelledby="appSidebarLabel">
         <div class="mobile-sidebar-head">
@@ -528,41 +529,41 @@
         </div>
         <div class="app-sidebar-panel offcanvas-body">
             <nav class="nav flex-column sidebar-nav">
-                <a class="sidebar-link <?php echo $currentSection === 'dashboard' ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/dashboard">
-                    <span class="sidebar-icon">D</span>
+                <a title="Dashboard" class="sidebar-link <?php echo $currentSection === 'dashboard' ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/dashboard">
+                    <span class="sidebar-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>
                     <span>Dashboard</span>
                 </a>
-                <a class="sidebar-link <?php echo $currentSection === 'documents' && $currentUrl === 'documents' ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/documents">
-                    <span class="sidebar-icon">F</span>
+                <a title="Documents" class="sidebar-link <?php echo $currentSection === 'documents' && $currentUrl === 'documents' ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/documents">
+                    <span class="sidebar-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7h6l2-3h10v16H3z"/></svg></span>
                     <span>Documents</span>
                 </a>
-                <a class="sidebar-link <?php echo $currentSection === 'documents' && strpos($currentUrl, 'documents/outgoing') === 0 ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/documents/outgoing">
-                    <span class="sidebar-icon">O</span>
+                <a title="Outgoing" class="sidebar-link <?php echo $currentSection === 'documents' && strpos($currentUrl, 'documents/outgoing') === 0 ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/documents/outgoing">
+                    <span class="sidebar-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 11 18-8-8 18-2-8zM11 13l10-10"/></svg></span>
                     <span>Outgoing</span>
                 </a>
-                <a class="sidebar-link <?php echo $currentSection === 'documents' && strpos($currentUrl, 'documents/incoming') === 0 ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/documents/incoming">
-                    <span class="sidebar-icon">I</span>
+                <a title="Incoming" class="sidebar-link <?php echo $currentSection === 'documents' && strpos($currentUrl, 'documents/incoming') === 0 ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/documents/incoming">
+                    <span class="sidebar-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4h16v16H4zM8 12l4 4 4-4M12 7v9"/></svg></span>
                     <span>Incoming</span>
                 </a>
-                <a class="sidebar-link <?php echo $currentSection === 'documents' && strpos($currentUrl, 'documents/create') === 0 ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/documents/create">
-                    <span class="sidebar-icon">+</span>
+                <a title="Create Document" class="sidebar-link <?php echo $currentSection === 'documents' && strpos($currentUrl, 'documents/create') === 0 ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/documents/create">
+                    <span class="sidebar-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H5v18h14v-9M9 8h4M9 12h3M18 2v6M15 5h6"/></svg></span>
                     <span>Create Document</span>
                 </a>
-                <a class="sidebar-link <?php echo $currentSection === 'actionSlips' ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/actionSlips">
-                    <span class="sidebar-icon">A</span>
+                <a title="Department Action Slip" class="sidebar-link <?php echo $currentSection === 'actionSlips' ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/actionSlips">
+                    <span class="sidebar-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4H5v17h14V4h-3M8 3h8v4H8zM8 12h8M8 16h6"/></svg></span>
                     <span>Department Action Slip</span>
                 </a>
-                <a class="sidebar-link <?php echo $currentSection === 'users' && strpos($currentUrl, 'users/profile') === 0 ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/users/profile">
-                    <span class="sidebar-icon">P</span>
+                <a title="My Profile" class="sidebar-link <?php echo $currentSection === 'users' && strpos($currentUrl, 'users/profile') === 0 ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/users/profile">
+                    <span class="sidebar-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg></span>
                     <span>My Profile</span>
                 </a>
                 <?php if (($_SESSION['role'] ?? '') === 'admin'): ?>
-                    <a class="sidebar-link <?php echo $currentSection === 'departments' ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/departments">
-                        <span class="sidebar-icon">D</span>
+                    <a title="Department Management" class="sidebar-link <?php echo $currentSection === 'departments' ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/departments">
+                        <span class="sidebar-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V3h16v18M8 7h2M14 7h2M8 11h2M14 11h2M10 21v-5h4v5"/></svg></span>
                         <span>Department Management</span>
                     </a>
-                    <a class="sidebar-link <?php echo $currentSection === 'users' && $currentUrl === 'users' ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/users">
-                        <span class="sidebar-icon">U</span>
+                    <a title="User Management" class="sidebar-link <?php echo $currentSection === 'users' && $currentUrl === 'users' ? 'active' : ''; ?>" href="<?php echo URLROOT; ?>/users">
+                        <span class="sidebar-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3"/><path d="M2 21v-3a7 7 0 0 1 14 0v3M17 5a3 3 0 0 1 0 6M22 21v-3a7 7 0 0 0-4-6"/></svg></span>
                         <span>User Management</span>
                     </a>
                 <?php endif; ?>
@@ -597,7 +598,7 @@
             </div>
             <div class="topbar-user">
                 <div class="dropdown">
-                    <a href="#" class="notification-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                    <a href="#" aria-label="Notifications" class="notification-toggle" data-bs-toggle="dropdown" aria-expanded="false">
                         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                             <path d="M15 17h5l-1.4-1.4a2 2 0 0 1-.6-1.4V11a6 6 0 1 0-12 0v3.2a2 2 0 0 1-.6 1.4L4 17h5"></path>
                             <path d="M10 17a2 2 0 0 0 4 0"></path>
@@ -648,7 +649,7 @@
         <div class="content-frame">
             <?php foreach ($pageFlashMessages as $flashMessage): ?>
                 <?php if (!empty($flashMessage['message'])): ?>
-                    <div class="alert alert-<?php echo ($flashMessage['type'] ?? 'success') === 'error' ? 'danger' : 'success'; ?> app-card border-0 mb-4">
+                    <div role="<?php echo ($flashMessage['type'] ?? 'success') === 'error' ? 'alert' : 'status'; ?>" class="alert alert-<?php echo ($flashMessage['type'] ?? 'success') === 'error' ? 'danger' : 'success'; ?> app-card border-0 mb-4">
                         <?php echo htmlspecialchars($flashMessage['message']); ?>
                     </div>
                 <?php endif; ?>

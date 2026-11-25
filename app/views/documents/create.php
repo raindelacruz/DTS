@@ -1,10 +1,10 @@
-<?php require_once APPROOT . '/views/layout/header.php'; ?>
+<?php $enhancedDocumentCreate = true; require_once APPROOT . '/views/layout/header.php'; ?>
 
-<div class="page-hero">
-    <div><h1 class="section-title">Create Document</h1></div>
+<div class="page-hero create-page-heading">
+    <div><h1 class="section-title">Create Document</h1><p>Register and route a new document.</p></div>
 </div>
 
-<div class="app-card p-4 p-lg-5">
+<div class="document-create">
     <?php
     $formAction = $formAction ?? (URLROOT . '/documents/store');
     $documentData = $documentData ?? ['title' => '', 'type' => ''];
@@ -15,7 +15,7 @@
     $cancelUrl = $cancelUrl ?? (URLROOT . '/documents');
     $showAttachmentHint = $showAttachmentHint ?? false;
     $nextPrefix = $nextPrefix ?? '';
-    require APPROOT . '/views/documents/_form.php';
+    require APPROOT . '/views/documents/_create_form.php';
     ?>
 </div>
 
