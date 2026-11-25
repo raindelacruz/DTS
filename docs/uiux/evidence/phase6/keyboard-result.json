@@ -1,0 +1,9 @@
+{
+  "source": "72ea44d5a9db974c006dda3989c006bb00562dbc",
+  "desktopCollapseExpand": true,
+  "selectionEnterOpens": true,
+  "selectionArrowMovesToCheckbox": true,
+  "selectionEscapeClosesAndRestoresFocus": true,
+  "mobileMenuEscapeCloses": true,
+  "scope": "Synthetic browser interaction checks, not a full assistive-technology audit."
+}

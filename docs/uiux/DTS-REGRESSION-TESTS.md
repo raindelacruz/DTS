@@ -1,5 +1,7 @@
 # DTS UI/UX regression results
 
+Final Phase 6 results: [DTS-PHASE6-RESULTS.md](DTS-PHASE6-RESULTS.md). Committed candidate 72ea44d passed **66 tests, zero failures, zero skips** with RUN_SECURITY_DB_TESTS=1 on a new loopback-only MariaDB instance. The default suite remains 61 passes/five opt-in skips. Final CSP/browser matrix: 270 checks, zero overflow/viewport/name findings and zero console errors/warnings. See evidence/phase6 for exact output, provenance and limits.
+
 Phase 5 results: [DTS-PHASE5-RESULTS.md](DTS-PHASE5-RESULTS.md). The suite now has 60 passes, zero failures and five isolated-database skips. Added 33 session/public presentation contracts and production reset-link, verification privacy, escaping and front-controller prefix checks. Earlier phase results remain historical.
 
 Phase 4 results: [DTS-PHASE4-RESULTS.md](DTS-PHASE4-RESULTS.md). The suite now has 58 passes, zero failures and five isolated-database skips, including 78 administrative form/table/helper contracts and external row-input ownership checks. Earlier phase results below remain historical.

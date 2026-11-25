@@ -1,6 +1,6 @@
 # DTS UI/UX assessment
 
-Assessment date: 25 November 2026. Phase 0 approved; Phase 1 implemented. Phase 2 is not authorized yet.
+Assessment date: 25 November 2026. The original assessment below records Phase 0/1 findings. Phases 1–5 were subsequently approved; Phase 6 local QA and release packaging are recorded in DTS-PHASE6-RESULTS.md.
 
 ## Architecture and baseline
 
@@ -18,7 +18,7 @@ Older screens mix gradients, large rounded panels, nested cards, duplicated inli
 
 Department/division/unit relationships are supported. No separate Reports, general Audit Log, System Configuration, administrator Add User, dynamic permissions or trusted-device management pages were found. Existing registration creates accounts; User Details holds administrative actions. Do not introduce missing capabilities through UI changes.
 
-Existing Google Fonts references and the application's CSP do not agree. Phase 1 preserves the policy and existing resources; system font fallback remains important. Offline dependency migration requires a separate scoped change.
+Existing Google Fonts references and the application's CSP did not agree. Phase 1 preserved the policy/resources. Phase 6 removed the inactive font references while keeping the existing font stack and system fallback; accepted Create geometry/colors matched under the unchanged CSP. Bootstrap CDN availability still requires staging verification. A future offline dependency migration remains a separate change.
 
 ## Phase 1 boundary
 

@@ -9,8 +9,8 @@
 | 2 | Dashboard and document management | Approved; d78a713 |
 | 3 | Department Action Slip presentation | Approved; ab71afe |
 | 4 | Existing user/department administrative interfaces | Approved; 5799570 |
-| 5 | Existing profile/authentication/verification/error interfaces; reporting only if an existing applicable interface is found | Implemented; awaiting review |
-| 6 | System-wide quality assurance and release package | Requires explicit approval |
+| 5 | Existing profile/authentication/verification/error interfaces; reporting only if an existing applicable interface is found | Approved; f8ab2bd |
+| 6 | System-wide quality assurance and release package | Local QA and release candidate prepared; release review pending |
 
 ## Phase 1 changes
 
@@ -32,10 +32,10 @@ Standardized existing User Management, User Details and department list/create/d
 
 ## Phase 5 changes
 
-Standardized profile, six standalone authentication views, public/authorized document verification and the existing generic 500 page. Retained native forms, CSRF contexts, invitation/reset/MFA branches, public fields and existing interaction scripts. Extracted only the generic 500 HTML from the front controller into a view; security headers, redirects, logging and status handling remain unchanged. See DTS-PHASE5-RESULTS.md. Phase 6 remains gated on explicit approval.
+Standardized profile, six standalone authentication views, public/authorized document verification and the existing generic 500 page. Retained native forms, CSRF contexts, invitation/reset/MFA branches, public fields and existing interaction scripts. Extracted only the generic 500 HTML from the front controller into a view; security headers, redirects, logging and status handling remain unchanged. See DTS-PHASE5-RESULTS.md.
 
-## Future phases
+## Phase 6 changes
 
-Phase 6: complete system-wide quality assurance and the release package after approval, including remaining staging/security/CSP/assistive-technology checks. No automatic deployment.
+Validated the clean committed candidate with 66 passing tests, including isolated security/database/HTTP tests, and 270 browser checks under the unchanged CSP. Corrected blocked font requests, Action Slip error tones and a generated-number label. Prepared verified upgrade/rollback archives with manifests, locked runtime dependencies and QA evidence. See DTS-PHASE6-RESULTS.md and DTS-RELEASE-CHECKLIST.md. Staging approval and explicit deployment authorization remain outstanding; no deployment occurred.
 
 Each phase must include its own screenshot review, role-based contract checks, functional/security results, limitations, rollback instructions and approval. No automatic transition or direct production deployment.

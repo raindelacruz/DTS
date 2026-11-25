@@ -52,7 +52,7 @@ The original client pagination keeps ten rows per page and the same selector/dat
 
 ## Remaining work
 
-Phase 2 adds document form adapters, history layouts and presentation status mappings. Phase 5 adds authentication presentation. More extensive screen-reader/contrast audits belong to Phase 6 once approved. Do not replace the accepted Create engine merely to remove duplication before an adapter has equivalent regression coverage.
+Phase 2 adds document form adapters, history layouts and presentation status mappings. Phase 5 adds authentication presentation. Phase 6 verifies sampled names, focus/keyboard behavior and shared text contrast under CSP. Human assistive-technology and staging sign-off remain release gates. Do not replace the accepted Create engine merely to remove duplication before an adapter has equivalent regression coverage.
 
 ## Document module adapters (Phase 2)
 
@@ -81,3 +81,7 @@ Standalone authentication, verification and server-error views load public_head.
 Profile opts into dts-profile.css and the same presentation helper through dtsModule=profile. Native profile/password/authentication forms remain independent and outside generic form snapshots/progress handling. dts-auth.js reads markup to associate existing errors, set semantic message roles and focus the existing autofocus/invalid/error target. It does not read credential values, store form state, intercept submissions, make requests or alter validation policy. MFA code errors are associated with the original autofocus field. The original inline password visibility, registration office mapping and local QR scripts remain intact.
 
 All original reset/invitation/remember-device/manual-key/QR display branches remain authoritative. Verification retains six public fields and the original authorized extension fields; styling must never decide document access. The generic server-error view displays only the original safe copy and Continue destination.
+
+## Final QA adjustments (Phase 6)
+
+Removed the Google Fonts links that the existing CSP blocked; the font stack and policy remain unchanged. The system fallback matches the accepted Create form under CSP. Returned/Cancelled statuses use the supported error tone in both document and Action Slip partials. Generated Action Slip numbers retain readonly/unnamed semantics and now have an associated label. No new dependency or business rule was introduced.

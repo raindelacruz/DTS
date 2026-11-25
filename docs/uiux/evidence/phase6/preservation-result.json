@@ -1,0 +1,61 @@
+{
+  "source_commit": "72ea44d5a9db974c006dda3989c006bb00562dbc",
+  "accepted_create_and_styles": [
+    {
+      "path": "app/views/documents/create.php",
+      "baseline": "f2c6cf9",
+      "baseline_blob": "0cf6a6a8268aac396188eff510c4221f869f3aa7",
+      "candidate_blob": "0cf6a6a8268aac396188eff510c4221f869f3aa7",
+      "identical": true
+    },
+    {
+      "path": "app/views/documents/_create_form.php",
+      "baseline": "f2c6cf9",
+      "baseline_blob": "41ff7dc5566b5b6179f3ff502ed24e9b94bd59ee",
+      "candidate_blob": "41ff7dc5566b5b6179f3ff502ed24e9b94bd59ee",
+      "identical": true
+    },
+    {
+      "path": "public/assets/dts-create.js",
+      "baseline": "f2c6cf9",
+      "baseline_blob": "cbcf8d6f3497903c590fda2862c6dc1cb33133e8",
+      "candidate_blob": "cbcf8d6f3497903c590fda2862c6dc1cb33133e8",
+      "identical": true
+    },
+    {
+      "path": "public/assets/dts-ui.css",
+      "baseline": "d80faa5",
+      "baseline_blob": "cac0bbd679deb487b61a61faf110fd692061afce",
+      "candidate_blob": "cac0bbd679deb487b61a61faf110fd692061afce",
+      "identical": true
+    },
+    {
+      "path": "public/assets/dts-tokens.css",
+      "baseline": "d80faa5",
+      "baseline_blob": "66dec18db8094bcf0de639bdd43771e518c93798",
+      "candidate_blob": "66dec18db8094bcf0de639bdd43771e518c93798",
+      "identical": true
+    },
+    {
+      "path": "public/assets/dts-legacy.css",
+      "baseline": "d80faa5",
+      "baseline_blob": "7cfdda474c1264991f626f17e4f70368b2fd8ba8",
+      "candidate_blob": "7cfdda474c1264991f626f17e4f70368b2fd8ba8",
+      "identical": true
+    }
+  ],
+  "unrelated_work": [
+    {
+      "path": "app/lib/ActionSlipPendingAction.php",
+      "unchanged": true
+    },
+    {
+      "path": "app/views/action_slips/index.php",
+      "unchanged": true
+    },
+    {
+      "path": "docs/action-slip-pending-action.md",
+      "unchanged": true
+    }
+  ]
+}

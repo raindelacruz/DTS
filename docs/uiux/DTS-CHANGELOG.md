@@ -1,5 +1,17 @@
 # DTS UI/UX changelog
 
+## 25 November 2026 — Phase 6
+
+- Removed inactive Google Fonts links blocked by the existing CSP; retained the shared font stack/system fallback and unchanged policy. Accepted Create geometry/colors matched at all six sizes.
+- Corrected Returned/Cancelled Action Slip badges to the shared error tone and associated the generated tracking-number label with its readonly field.
+- Added a semantic status regression test. Default suite: 61 passed/five database-dependent skips. Clean committed candidate with a disposable loopback MariaDB instance: 66 passed, zero failed, zero skipped.
+- Rechecked 45 fixture screens at six sizes under the real CSP: 270 passed with no page overflow, viewport mismatches, sampled unlabelled visible controls or console errors/warnings. Verified keyboard navigation and eight shared text contrast pairs.
+- Added a standard-library packaging/QA tool, source-preservation evidence, final screenshots and staging/deployment checklist.
+- Built a committed upgrade candidate with locked PHP dependencies, prebuilt frontend assets, per-file manifests and ZIP checksums, plus a rollback archive targeting the accepted Create baseline. SQL dumps, operational data, secrets, logs, uploads, Git metadata, node_modules and unrelated working changes are excluded.
+- Left existing SQL dumps and unrelated Pending Action By changes untouched. Temporary database instances were stopped/removed. An unused source scratch folder remains outside the package after automatic approval review blocked its removal.
+- Corrected legacy bootstrap/deployment documentation so operational SQL dumps are not described as clean seed files.
+- Local QA/package preparation is complete; production/staging operator sign-off and deployment remain separate gates.
+
 ## 25 November 2026 — Phase 5
 
 - Standardized profile, login, registration, MFA challenge/setup, reset request/completion, document verification and the generic server-error presentation using shared local tokens and baseline styling.

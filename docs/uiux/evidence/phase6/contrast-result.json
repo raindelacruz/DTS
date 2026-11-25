@@ -1,0 +1,64 @@
+{
+  "source_commit": "72ea44d5a9db974c006dda3989c006bb00562dbc",
+  "policy_sha256": "12d78a92db98c429c67ac6569bb2a5a257f6314c16720b2578d02367cd9e2fbd",
+  "text_pairs": [
+    {
+      "foreground": "#172b3a",
+      "background": "#fff",
+      "token": "ink/surface",
+      "ratio": 14.552206551498765,
+      "normal_text_minimum": true
+    },
+    {
+      "foreground": "#526473",
+      "background": "#fff",
+      "token": "muted/surface",
+      "ratio": 6.123882321748757,
+      "normal_text_minimum": true
+    },
+    {
+      "foreground": "#fff",
+      "background": "#115e59",
+      "token": "surface/brand",
+      "ratio": 7.583501565900062,
+      "normal_text_minimum": true
+    },
+    {
+      "foreground": "#166534",
+      "background": "#dcfce7",
+      "token": "success/success-bg",
+      "ratio": 6.4923831516894746,
+      "normal_text_minimum": true
+    },
+    {
+      "foreground": "#854d0e",
+      "background": "#fef3c7",
+      "token": "warning/warning-bg",
+      "ratio": 6.152649034202301,
+      "normal_text_minimum": true
+    },
+    {
+      "foreground": "#a52b28",
+      "background": "#fcebea",
+      "token": "danger/danger-bg",
+      "ratio": 6.119009420341685,
+      "normal_text_minimum": true
+    },
+    {
+      "foreground": "#1e40af",
+      "background": "#e8efff",
+      "token": "info/info-bg",
+      "ratio": 7.568461498962825,
+      "normal_text_minimum": true
+    },
+    {
+      "foreground": "#475569",
+      "background": "#eef2f5",
+      "token": "neutral/neutral-bg",
+      "ratio": 6.731417614943876,
+      "normal_text_minimum": true
+    }
+  ],
+  "reference": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+  "scope": "Eight shared text token pairs only; not a complete accessibility certification."
+}

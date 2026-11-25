@@ -44,6 +44,16 @@ The Phase 5 commit is titled `Standardize profile authentication verification an
 
 The pre-Phase-5 snapshot is `C:\Users\HUAWEI\.codex\backups\dts-uiux-phase5-20261125`. It includes the original session/public/profile views, complete front controller, layout references, authentication controllers/helper, accepted Create assets, unrelated files, manifest hashes and existing.patch. For manual recovery, restore the six auth views, profile, verification, public/index.php and conditional layout references together. The old front controller embeds the generic 500 HTML; restore that reference before removing the new error view or public partials/assets. Do not overwrite unchanged controllers/helpers or unrelated work. Review later changes before applying any revert.
 
+## Phase 6 release archives
+
+The runtime candidate is pinned to 72ea44d. Its companion rollback archive targets the accepted pre-modernization Create baseline f2c6cf9. ROLLBACK.json enumerates 28 prior files to restore and 31 added paths to review; no deletion or restoration is executed automatically. Compare candidate hashes and later work before removing any release-owned path. Prefer switching to the previous complete release directory.
+
+The runtime archive excludes existing SQL dumps, secrets, uploads/logs, node_modules and unrelated working changes. It includes locked PHP dependencies and prebuilt public assets. Keep live service configuration, APP_KEY, writable storage and the database outside archive replacement. No schema change was introduced by the UI modernization.
+
+For development rollback of Phase 6 only, review/revert `Resolve CSP font requests and Action Slip status tones` (8b0ff99) and `Associate the Action Slip tracking number label` (72ea44d), plus the separate QA tooling/documentation commit if desired. Retain approved f8ab2bd and earlier UI work. Preserve the three unrelated Pending Action By modifications.
+
+See DTS-RELEASE-CHECKLIST.md for staging gates, checksum verification and atomic release recovery. Test rollback against a separate staging copy before any deployment.
+
 ## Deployment recommendations (all phases)
 
 Do not deploy directly to production. Review completed phases, complete remaining staging gates, deploy a consistent set of PHP/CSS/JS files, verify static assets and authentication under the real CSP, and retain the previous release directory. Follow the same phase-scoped recovery process for later phases.

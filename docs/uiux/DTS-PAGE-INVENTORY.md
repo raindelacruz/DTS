@@ -2,6 +2,8 @@
 
 The Phase 0 baseline contained 30 views/partials and eight controllers. Phase 1 adds eight presentation components; no operational pages were added.
 
+Phase 6 inventory: 46 PHP views/partials, eight unchanged controllers, ten DTS stylesheets and seven DTS interaction scripts. The added generic error view extracts existing front-controller HTML. New module/status/feedback/public-layout partials reuse existing routes. The three legacy document templates remain inactive as documented below; no Reports, Add User or configuration interface was introduced.
+
 | Source | Forms | Tables | Scope |
 | --- | ---: | ---: | --- |
 | `app/views/action_slips/create.php` | 1 | 0 | Existing operational/authentication/shared view |

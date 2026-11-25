@@ -6,6 +6,8 @@ Set the virtual host `DocumentRoot` to the repository's `public` directory. Neve
 
 Do not deploy `dts_db.sql`, development logs, or local backup files inside the web root.
 
+For the UI/UX upgrade, follow `docs/uiux/DTS-RELEASE-CHECKLIST.md`. This upgrade introduces no schema migration and excludes SQL dumps. Repository dumps contain operational records; use a separately approved schema-only baseline for new installations rather than treating these files as clean seeds.
+
 ## Required environment
 
 Set these values in the service or Apache virtual-host environment:

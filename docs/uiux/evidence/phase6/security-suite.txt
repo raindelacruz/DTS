@@ -1,0 +1,68 @@
+[PASS] division manager waits after delegation and reviews mixed recipients independently
+[PASS] division delegation submits all recipients once and rolls back failures
+[PASS] pending names follow parallel divisions and individual completion reviews
+[PASS] pending names handle unit staff returns and confirmation before division review
+[PASS] completed slip badge does not hide staff output awaiting manager review
+[PASS] department manager returns after delegated branch is resolved
+[PASS] office recipients show all active managers and named unit recipient stays specific
+[PASS] legacy recipients cancelled branches and empty states are handled
+[PASS] pending name enrichment batches existing rows without changing stored data
+[PASS] parallel unit and staff assignments can receive independently
+[PASS] unit completion preserves parallel staff assignment and active rollup
+[PASS] direct unit staff assignments remain independent and cannot be duplicated by unit heads
+[PASS] action slip presentation preserves forms targets filters history and links across roles and states
+[PASS] action slip titles pending names restored values and history escape hostile content
+[PASS] completion forms submit real files and history links open saved output
+[PASS] administrator network matching account policy emergency expiry and bound challenge
+[PASS] administrator reauthentication uses shared counters rejects replay and fails closed on audit outage
+[PASS] administrative presentation preserves protected forms and office row associations
+[PASS] administrative views escape restored data and keep protected forms outside generic form snapshots
+[PASS] MFA challenge binds account version expiry and attempt budget
+[PASS] TOTP matching returns step preserves tolerance and rejects malformed codes
+[PASS] database authentication guard limits retries and rejects replay without cross-account denial
+[PASS] untrusted client cannot forge forwarded source address
+[PASS] trusted chain stops at rightmost untrusted hop
+[PASS] malformed and oversized proxy chains fall back to peer
+[PASS] proxy allowlist normalizes equivalent IPv6 addresses
+[PASS] action slip sequence reservation uses row locking
+[PASS] action slip fan-out records assignments on the original slip
+[PASS] action slip title stores manual form entry
+[PASS] action slip workflow uses assignment status rollups
+[PASS] action slip staff confirmations are targeted per assignment
+[PASS] action slip unit prefixes avoid duplicated parent segments
+[PASS] document qr token generation handles duplicate-token races
+[PASS] document prefixes ignore unit-level codes
+[PASS] document draft creator can edit and release with division prefix
+[PASS] unit users can release documents to parent division chief only
+[PASS] admin can view all documents and history
+[PASS] create view preserves every role-specific named control and restored selection
+[PASS] document modernization preserves prior form action and payload contracts across roles and states
+[PASS] document titles filter values and details remain escaped and dashboard counts are unchanged
+[PASS] all migrations return callables
+[PASS] protected reset quotas tokens concurrency mail failures and atomic rollback
+[PASS] registration identifier policy preserves existing formats and rejects malformed input
+[PASS] registration requires explicit eligibility configuration before enforcement
+[PASS] registration invitations concurrency approval privacy notifications and failure rollback
+[PASS] password policy rejects weak passwords
+[PASS] login ip throttle has separate higher threshold
+[PASS] safe redirects allow local paths only
+[PASS] application cookies default to root path
+[PASS] cookie cleanup includes legacy app paths
+[PASS] empty rewritten urls fall back to login route
+[PASS] pdf overlay dependencies are checked lazily
+[PASS] trusted mfa cookie can validate without database lookup
+[PASS] mfa remember device writes cookies on known paths
+[PASS] csrf tokens survive missing form-state session
+[PASS] sensitive value encryption round trips
+[PASS] database monitor preserves atomic counts privacy retention and worker concurrency
+[PASS] monitoring failure is explicit and does not expose exception detail
+[PASS] monitoring does not roll back an existing caller transaction
+[PASS] invalid monitoring policies cannot silently become unlimited
+[PASS] session view modernization preserves forms CSRF contexts inline behavior and verification fields
+[PASS] public verification reset link visibility and error handling retain their boundaries
+[PASS] shared shell preserves role navigation active routes POST logout and CSRF
+[PASS] shared presentation escapes labels errors and rejects unsafe action URLs
+[PASS] totp service generates and verifies current code
+[PASS] document and action slip rejection statuses use the shared error tone with visible labels
+
+66 passed, 0 failed, 0 skipped.
