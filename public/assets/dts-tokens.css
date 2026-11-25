@@ -1,0 +1,43 @@
+/* Accepted Create Document values are the shared design baseline. */
+:root{--dts-brand:#115e59;--dts-brand-hover:#0d4b47;--dts-ink:#172b3a;--dts-muted:#526473;--dts-border:#d6dfe3;--dts-surface:#fff;--dts-radius:8px;--dts-focus:0 0 0 3px #b7ded9;--dts-select-chevron:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e")}
+:root {
+    --dts-bg: #f5f7f8;
+    --dts-surface-subtle: #f8fafb;
+    --dts-brand-soft: #d9ece9;
+    --dts-success: #166534;
+    --dts-success-bg: #dcfce7;
+    --dts-warning: #854d0e;
+    --dts-warning-bg: #fef3c7;
+    --dts-danger: #a52b28;
+    --dts-danger-bg: #fcebea;
+    --dts-info: #1e40af;
+    --dts-info-bg: #e8efff;
+    --dts-neutral: #475569;
+    --dts-neutral-bg: #eef2f5;
+    --dts-font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    --dts-font-xs: .75rem;
+    --dts-font-sm: .8125rem;
+    --dts-font-base: .875rem;
+    --dts-font-title: 1.3rem;
+    --dts-font-section: .9rem;
+    --dts-line-height: 1.5;
+    --dts-space-1: .25rem;
+    --dts-space-2: .5rem;
+    --dts-space-3: .75rem;
+    --dts-space-4: 1rem;
+    --dts-space-6: 1.5rem;
+    --dts-space-8: 2rem;
+    --dts-radius-control: 6px;
+    --dts-shadow: 0 2px 8px #172b3a08;
+    --dts-shadow-popover: 0 7px 20px #172b3a20;
+    --dts-control-height: 38px;
+    --dts-sidebar-width: 228px;
+    --dts-sidebar-rail: 76px;
+    --dts-duration: 150ms;
+    --dts-layer-actions: 1100;
+    --dts-layer-header: 1200;
+    --dts-layer-picker: 1250;
+    --dts-layer-notification: 1300;
+    --dts-layer-navigation: 2050;
+    /* Breakpoints used in media queries: mobile 576px, shell 992px, wide forms 1200px. */
+}
