@@ -1,0 +1,1638 @@
+{
+    "admin/index/none": {
+        "forms": "f494acbbf17bbc67d5fb6036eee54fbae5f057c7b9eb3ed235841620d38dcc6a",
+        "tables": "202374dc6b6f90d357e24d9eab194f6f87e394f86c3604355eb5f3dde732dc1b",
+        "routes": [
+            ""
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/create",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/show/101",
+            "http://localhost/DTS/public/actionSlips/show/99"
+        ]
+    },
+    "admin/create/none": {
+        "forms": "01b8a4f92e6b3750feb3e619153a7e0dcc2dad35e5860492827d0e21f8f5617c",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/store"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips"
+        ]
+    },
+    "admin/create/errors": {
+        "forms": "01b8a4f92e6b3750feb3e619153a7e0dcc2dad35e5860492827d0e21f8f5617c",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/store"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips"
+        ]
+    },
+    "admin/view/none": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/receive_department": {
+        "forms": "a6d2b737bb53cb864f615075a3666df3c323d210068d60e3e646ca64e2469c3d",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/receiveDepartment/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/cancel_draft": {
+        "forms": "9752bdb493fdf44aeb699e16c4719cf26077edd14639d723167731f70b55b6a8",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/cancelDraft/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/finalize_draft": {
+        "forms": "a725221acfd64acbf1bb9b4982790e886a427023b9cf7962bd67b3a633d5a4b8",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/finalizeDraft/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/route_department": {
+        "forms": "f46b758414a9058b218cbb043690391dfc0bbcdff216c9301d4a99521e762859",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/routeDepartment/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/delegate_division": {
+        "forms": "689d3a371344eb2887bc224bd0520949c2f281bc58833390382e0aa2985bc865",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateDivision/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/receive_division": {
+        "forms": "1ebe318336deb60fae51e57c843ebaf88f4e0cca7d31a3483c7267042844d33e",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/receiveDivision/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/delegate_recipients": {
+        "forms": "2e7c91938415fd3732cc4c9c81aacf5516e9615185692ca2def63d26339e9fc1",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateRecipients/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/receive_unit": {
+        "forms": "cb245b2553cbac663c5b87eeee6b54a9fa7d7e58f3ab7f9bf107dcd91a653e02",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/receiveUnit/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/delegate_staff": {
+        "forms": "36837193c881419928f673e81a471bc7bcfef5017061256837b7fce6a99d1570",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/start_staff": {
+        "forms": "a5941533333acfb4ee366b8ff559e2fced60b7f5e7d4353bcd76e571da0ae4c8",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/startStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/complete_staff": {
+        "forms": "4599cab6ca082d9dd824303c49bb2e4a369a4b41ccc1a7666911156df3cb8770",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/confirm_division": {
+        "forms": "abec2c1e10782ddf8b9085225870c652fc26bf10b284a6ae8199a61b62f33cef",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/confirm_unit": {
+        "forms": "39eed7f9c5a463dee7083aab554015d251e4bb9647ed68d4728d6c29084e8090",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/confirmUnit/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmUnit/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/confirm_unit_for_division": {
+        "forms": "ff7b05e31961fe7ba5408c2957791786cbc842b8119226cbd9a70623b19a5c1b",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/complete_unit": {
+        "forms": "e95877579ab1fb6eafaa815c97584d3caeeea3bd767f95cd25ec529d07daf59a",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeUnit/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/complete_division": {
+        "forms": "b0d2e20e2f6106587db4cccb9a7fe3b277d6780399897974585f816ed16a2e80",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeDivision/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/complete_department": {
+        "forms": "356ef652b2b26dbbafd5385dc81c2e194bbfd9ad5ac5d1ce6d352c81be1f140a",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeDepartment/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/close": {
+        "forms": "a3b4cd511ba653647f5846c187c149f62535f7703b4cf7dade6f3de9cfaae10c",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/close/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/return": {
+        "forms": "20f784c3bf0a2ac4c4a87998f7dfa3763838e600313f472e98d3baaccca6f960",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/division-draft": {
+        "forms": "a725221acfd64acbf1bb9b4982790e886a427023b9cf7962bd67b3a633d5a4b8",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/finalizeDraft/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/unit-staff": {
+        "forms": "b662225ddf31f3fcbb8cc0dd260f595b3c369a21421c34880a6fe43f5cb163da",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/department-staff": {
+        "forms": "83f0cff1b3060745d46bb097fa3993dcc770b69de0d37ccd7761b82f885bf0a6",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/parallel-review": {
+        "forms": "36f71cab529e6b7f5a136eccfd65233275fc539fca2b9694b4a07b4c8d3b6571",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/waiting": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/returned": {
+        "forms": "74ed808bc08c798a77df9418472916281f86190642d3c6f1ab80fa213a46ca07",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/empty-return-staff": {
+        "forms": "09df7eb976bd7c9bd1dcaa0fce947f2c2a51c30e25453bda9b25f05c95b53257",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "admin/view/empty-return-unit": {
+        "forms": "abf995e98445b11f78e3601cc1e0e17e5cbad16c876339f2e79b8b91758163eb",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/index/none": {
+        "forms": "f494acbbf17bbc67d5fb6036eee54fbae5f057c7b9eb3ed235841620d38dcc6a",
+        "tables": "202374dc6b6f90d357e24d9eab194f6f87e394f86c3604355eb5f3dde732dc1b",
+        "routes": [
+            ""
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/create",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/show/101",
+            "http://localhost/DTS/public/actionSlips/show/99"
+        ]
+    },
+    "manager/create/none": {
+        "forms": "1b5cab9f0ea1737885e9b98472f5459d33f58cb6aa8a7dad705583d5f17c9ea2",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/store"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips"
+        ]
+    },
+    "manager/create/errors": {
+        "forms": "1b5cab9f0ea1737885e9b98472f5459d33f58cb6aa8a7dad705583d5f17c9ea2",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/store"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips"
+        ]
+    },
+    "manager/view/none": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/receive_department": {
+        "forms": "a6d2b737bb53cb864f615075a3666df3c323d210068d60e3e646ca64e2469c3d",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/receiveDepartment/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/cancel_draft": {
+        "forms": "9752bdb493fdf44aeb699e16c4719cf26077edd14639d723167731f70b55b6a8",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/cancelDraft/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/finalize_draft": {
+        "forms": "58e80eba0e5fbe525f8e968607be68eaf8d2aa6a125916ae576070a7dd26cb85",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/finalizeDraft/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/route_department": {
+        "forms": "f46b758414a9058b218cbb043690391dfc0bbcdff216c9301d4a99521e762859",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/routeDepartment/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/delegate_division": {
+        "forms": "689d3a371344eb2887bc224bd0520949c2f281bc58833390382e0aa2985bc865",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateDivision/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/receive_division": {
+        "forms": "1ebe318336deb60fae51e57c843ebaf88f4e0cca7d31a3483c7267042844d33e",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/receiveDivision/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/delegate_recipients": {
+        "forms": "2e7c91938415fd3732cc4c9c81aacf5516e9615185692ca2def63d26339e9fc1",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateRecipients/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/receive_unit": {
+        "forms": "cb245b2553cbac663c5b87eeee6b54a9fa7d7e58f3ab7f9bf107dcd91a653e02",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/receiveUnit/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/delegate_staff": {
+        "forms": "36837193c881419928f673e81a471bc7bcfef5017061256837b7fce6a99d1570",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/start_staff": {
+        "forms": "a5941533333acfb4ee366b8ff559e2fced60b7f5e7d4353bcd76e571da0ae4c8",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/startStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/complete_staff": {
+        "forms": "4599cab6ca082d9dd824303c49bb2e4a369a4b41ccc1a7666911156df3cb8770",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/confirm_division": {
+        "forms": "abec2c1e10782ddf8b9085225870c652fc26bf10b284a6ae8199a61b62f33cef",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/confirm_unit": {
+        "forms": "39eed7f9c5a463dee7083aab554015d251e4bb9647ed68d4728d6c29084e8090",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/confirmUnit/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmUnit/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/confirm_unit_for_division": {
+        "forms": "ff7b05e31961fe7ba5408c2957791786cbc842b8119226cbd9a70623b19a5c1b",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/complete_unit": {
+        "forms": "e95877579ab1fb6eafaa815c97584d3caeeea3bd767f95cd25ec529d07daf59a",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeUnit/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/complete_division": {
+        "forms": "b0d2e20e2f6106587db4cccb9a7fe3b277d6780399897974585f816ed16a2e80",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeDivision/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/complete_department": {
+        "forms": "356ef652b2b26dbbafd5385dc81c2e194bbfd9ad5ac5d1ce6d352c81be1f140a",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeDepartment/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/close": {
+        "forms": "a3b4cd511ba653647f5846c187c149f62535f7703b4cf7dade6f3de9cfaae10c",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/close/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/return": {
+        "forms": "20f784c3bf0a2ac4c4a87998f7dfa3763838e600313f472e98d3baaccca6f960",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/division-draft": {
+        "forms": "63b6d799e758bc885ac1930c9f7f1e47b99a828e4310e3471f8d0b9c384738f9",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/finalizeDraft/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/unit-staff": {
+        "forms": "b662225ddf31f3fcbb8cc0dd260f595b3c369a21421c34880a6fe43f5cb163da",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/department-staff": {
+        "forms": "83f0cff1b3060745d46bb097fa3993dcc770b69de0d37ccd7761b82f885bf0a6",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/parallel-review": {
+        "forms": "36f71cab529e6b7f5a136eccfd65233275fc539fca2b9694b4a07b4c8d3b6571",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/waiting": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/returned": {
+        "forms": "74ed808bc08c798a77df9418472916281f86190642d3c6f1ab80fa213a46ca07",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/empty-return-staff": {
+        "forms": "09df7eb976bd7c9bd1dcaa0fce947f2c2a51c30e25453bda9b25f05c95b53257",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "manager/view/empty-return-unit": {
+        "forms": "abf995e98445b11f78e3601cc1e0e17e5cbad16c876339f2e79b8b91758163eb",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/index/none": {
+        "forms": "f494acbbf17bbc67d5fb6036eee54fbae5f057c7b9eb3ed235841620d38dcc6a",
+        "tables": "202374dc6b6f90d357e24d9eab194f6f87e394f86c3604355eb5f3dde732dc1b",
+        "routes": [
+            ""
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/create",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/show/101",
+            "http://localhost/DTS/public/actionSlips/show/99"
+        ]
+    },
+    "staff/create/none": {
+        "forms": "1b737bb673e64b2ffa20629d4744aa62527bf323436b740ec09732c57f478954",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/store"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips"
+        ]
+    },
+    "staff/create/errors": {
+        "forms": "1b737bb673e64b2ffa20629d4744aa62527bf323436b740ec09732c57f478954",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/store"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips"
+        ]
+    },
+    "staff/view/none": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/receive_department": {
+        "forms": "a6d2b737bb53cb864f615075a3666df3c323d210068d60e3e646ca64e2469c3d",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/receiveDepartment/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/cancel_draft": {
+        "forms": "9752bdb493fdf44aeb699e16c4719cf26077edd14639d723167731f70b55b6a8",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/cancelDraft/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/finalize_draft": {
+        "forms": "a725221acfd64acbf1bb9b4982790e886a427023b9cf7962bd67b3a633d5a4b8",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/finalizeDraft/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/route_department": {
+        "forms": "f46b758414a9058b218cbb043690391dfc0bbcdff216c9301d4a99521e762859",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/routeDepartment/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/delegate_division": {
+        "forms": "689d3a371344eb2887bc224bd0520949c2f281bc58833390382e0aa2985bc865",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateDivision/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/receive_division": {
+        "forms": "1ebe318336deb60fae51e57c843ebaf88f4e0cca7d31a3483c7267042844d33e",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/receiveDivision/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/delegate_recipients": {
+        "forms": "2e7c91938415fd3732cc4c9c81aacf5516e9615185692ca2def63d26339e9fc1",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateRecipients/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/receive_unit": {
+        "forms": "cb245b2553cbac663c5b87eeee6b54a9fa7d7e58f3ab7f9bf107dcd91a653e02",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/receiveUnit/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/delegate_staff": {
+        "forms": "36837193c881419928f673e81a471bc7bcfef5017061256837b7fce6a99d1570",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/start_staff": {
+        "forms": "a5941533333acfb4ee366b8ff559e2fced60b7f5e7d4353bcd76e571da0ae4c8",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/startStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/complete_staff": {
+        "forms": "4599cab6ca082d9dd824303c49bb2e4a369a4b41ccc1a7666911156df3cb8770",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/confirm_division": {
+        "forms": "abec2c1e10782ddf8b9085225870c652fc26bf10b284a6ae8199a61b62f33cef",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/confirm_unit": {
+        "forms": "39eed7f9c5a463dee7083aab554015d251e4bb9647ed68d4728d6c29084e8090",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/confirmUnit/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmUnit/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/confirm_unit_for_division": {
+        "forms": "ff7b05e31961fe7ba5408c2957791786cbc842b8119226cbd9a70623b19a5c1b",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/complete_unit": {
+        "forms": "e95877579ab1fb6eafaa815c97584d3caeeea3bd767f95cd25ec529d07daf59a",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeUnit/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/complete_division": {
+        "forms": "b0d2e20e2f6106587db4cccb9a7fe3b277d6780399897974585f816ed16a2e80",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeDivision/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/complete_department": {
+        "forms": "356ef652b2b26dbbafd5385dc81c2e194bbfd9ad5ac5d1ce6d352c81be1f140a",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeDepartment/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/close": {
+        "forms": "a3b4cd511ba653647f5846c187c149f62535f7703b4cf7dade6f3de9cfaae10c",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/close/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/return": {
+        "forms": "20f784c3bf0a2ac4c4a87998f7dfa3763838e600313f472e98d3baaccca6f960",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/division-draft": {
+        "forms": "a725221acfd64acbf1bb9b4982790e886a427023b9cf7962bd67b3a633d5a4b8",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/finalizeDraft/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/unit-staff": {
+        "forms": "b662225ddf31f3fcbb8cc0dd260f595b3c369a21421c34880a6fe43f5cb163da",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/department-staff": {
+        "forms": "83f0cff1b3060745d46bb097fa3993dcc770b69de0d37ccd7761b82f885bf0a6",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/parallel-review": {
+        "forms": "36f71cab529e6b7f5a136eccfd65233275fc539fca2b9694b4a07b4c8d3b6571",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/waiting": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/returned": {
+        "forms": "74ed808bc08c798a77df9418472916281f86190642d3c6f1ab80fa213a46ca07",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/empty-return-staff": {
+        "forms": "09df7eb976bd7c9bd1dcaa0fce947f2c2a51c30e25453bda9b25f05c95b53257",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "staff/view/empty-return-unit": {
+        "forms": "abf995e98445b11f78e3601cc1e0e17e5cbad16c876339f2e79b8b91758163eb",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/index/none": {
+        "forms": "f494acbbf17bbc67d5fb6036eee54fbae5f057c7b9eb3ed235841620d38dcc6a",
+        "tables": "202374dc6b6f90d357e24d9eab194f6f87e394f86c3604355eb5f3dde732dc1b",
+        "routes": [
+            ""
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/create",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/show/101",
+            "http://localhost/DTS/public/actionSlips/show/99"
+        ]
+    },
+    "custodian/create/none": {
+        "forms": "01b8a4f92e6b3750feb3e619153a7e0dcc2dad35e5860492827d0e21f8f5617c",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/store"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips"
+        ]
+    },
+    "custodian/create/errors": {
+        "forms": "01b8a4f92e6b3750feb3e619153a7e0dcc2dad35e5860492827d0e21f8f5617c",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/store"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips"
+        ]
+    },
+    "custodian/view/none": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/receive_department": {
+        "forms": "a6d2b737bb53cb864f615075a3666df3c323d210068d60e3e646ca64e2469c3d",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/receiveDepartment/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/cancel_draft": {
+        "forms": "9752bdb493fdf44aeb699e16c4719cf26077edd14639d723167731f70b55b6a8",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/cancelDraft/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/finalize_draft": {
+        "forms": "a725221acfd64acbf1bb9b4982790e886a427023b9cf7962bd67b3a633d5a4b8",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/finalizeDraft/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/route_department": {
+        "forms": "f46b758414a9058b218cbb043690391dfc0bbcdff216c9301d4a99521e762859",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/routeDepartment/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/delegate_division": {
+        "forms": "689d3a371344eb2887bc224bd0520949c2f281bc58833390382e0aa2985bc865",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateDivision/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/receive_division": {
+        "forms": "1ebe318336deb60fae51e57c843ebaf88f4e0cca7d31a3483c7267042844d33e",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/receiveDivision/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/delegate_recipients": {
+        "forms": "2e7c91938415fd3732cc4c9c81aacf5516e9615185692ca2def63d26339e9fc1",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateRecipients/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/receive_unit": {
+        "forms": "cb245b2553cbac663c5b87eeee6b54a9fa7d7e58f3ab7f9bf107dcd91a653e02",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/receiveUnit/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/delegate_staff": {
+        "forms": "36837193c881419928f673e81a471bc7bcfef5017061256837b7fce6a99d1570",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/start_staff": {
+        "forms": "a5941533333acfb4ee366b8ff559e2fced60b7f5e7d4353bcd76e571da0ae4c8",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/startStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/complete_staff": {
+        "forms": "4599cab6ca082d9dd824303c49bb2e4a369a4b41ccc1a7666911156df3cb8770",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/confirm_division": {
+        "forms": "abec2c1e10782ddf8b9085225870c652fc26bf10b284a6ae8199a61b62f33cef",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/confirm_unit": {
+        "forms": "39eed7f9c5a463dee7083aab554015d251e4bb9647ed68d4728d6c29084e8090",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/confirmUnit/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmUnit/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/confirm_unit_for_division": {
+        "forms": "ff7b05e31961fe7ba5408c2957791786cbc842b8119226cbd9a70623b19a5c1b",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/complete_unit": {
+        "forms": "e95877579ab1fb6eafaa815c97584d3caeeea3bd767f95cd25ec529d07daf59a",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeUnit/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/complete_division": {
+        "forms": "b0d2e20e2f6106587db4cccb9a7fe3b277d6780399897974585f816ed16a2e80",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeDivision/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/complete_department": {
+        "forms": "356ef652b2b26dbbafd5385dc81c2e194bbfd9ad5ac5d1ce6d352c81be1f140a",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeDepartment/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/close": {
+        "forms": "a3b4cd511ba653647f5846c187c149f62535f7703b4cf7dade6f3de9cfaae10c",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/close/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/return": {
+        "forms": "20f784c3bf0a2ac4c4a87998f7dfa3763838e600313f472e98d3baaccca6f960",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/division-draft": {
+        "forms": "a725221acfd64acbf1bb9b4982790e886a427023b9cf7962bd67b3a633d5a4b8",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/finalizeDraft/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/unit-staff": {
+        "forms": "b662225ddf31f3fcbb8cc0dd260f595b3c369a21421c34880a6fe43f5cb163da",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/department-staff": {
+        "forms": "83f0cff1b3060745d46bb097fa3993dcc770b69de0d37ccd7761b82f885bf0a6",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/delegateStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/parallel-review": {
+        "forms": "36f71cab529e6b7f5a136eccfd65233275fc539fca2b9694b4a07b4c8d3b6571",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101",
+            "http://localhost/DTS/public/actionSlips/confirmDivision/101",
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/waiting": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/returned": {
+        "forms": "74ed808bc08c798a77df9418472916281f86190642d3c6f1ab80fa213a46ca07",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/completeStaff/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/empty-return-staff": {
+        "forms": "09df7eb976bd7c9bd1dcaa0fce947f2c2a51c30e25453bda9b25f05c95b53257",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    },
+    "custodian/view/empty-return-unit": {
+        "forms": "abf995e98445b11f78e3601cc1e0e17e5cbad16c876339f2e79b8b91758163eb",
+        "tables": "6582dab081c80024f44318747b1ce6fe7940e2f1deef65a4ada73034d1e78835",
+        "routes": [
+            "http://localhost/DTS/public/actionSlips/returnSlip/101"
+        ],
+        "links": [
+            "http://localhost/DTS/public/actionSlips/show/99",
+            "http://localhost/DTS/public/actionSlips",
+            "http://localhost/DTS/public/actionSlips/attachment/101",
+            "http://localhost/DTS/public/actionSlips/eventAttachment/201"
+        ]
+    }
+}

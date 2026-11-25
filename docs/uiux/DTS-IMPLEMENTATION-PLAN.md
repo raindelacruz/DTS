@@ -6,8 +6,8 @@
 | --- | --- | --- |
 | 0 | Repository assessment, inventory, accepted design extraction, wireframes and risk plan | Approved |
 | 1 | Shared tokens/components/application shell and regression testing | Approved; d80faa5 |
-| 2 | Dashboard and document management | Implemented; awaiting review |
-| 3 | Department Action Slip presentation | Requires explicit approval |
+| 2 | Dashboard and document management | Approved; d78a713 |
+| 3 | Department Action Slip presentation | Implemented; awaiting review |
 | 4 | Existing user/department administrative interfaces | Requires explicit approval |
 | 5 | Existing profile/authentication/verification/error interfaces; reporting only if an existing applicable interface is found | Requires explicit approval |
 | 6 | System-wide quality assurance and release package | Requires explicit approval |
@@ -24,7 +24,7 @@ Dashboard, Documents, Incoming, Outgoing, Edit, Forward and Document Details now
 
 ## Future phases
 
-Phase 3: preserve Pending Action By, parallel assignments and target-specific completion/return decisions while standardizing the three existing views and embedded forms.
+Phase 3 completed: preserved Pending Action By, parallel assignments and target-specific completion/return decisions while standardizing the three existing views and embedded forms. See DTS-PHASE3-RESULTS.md. Phase 4 remains gated on explicit approval.
 
 Phase 4: retain User Details' separate protected submissions and access-change history. Standardize existing department/division/unit editing without changing codes, release restrictions or relationships.
 

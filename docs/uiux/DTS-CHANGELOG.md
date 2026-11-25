@@ -1,5 +1,15 @@
 # DTS UI/UX changelog
 
+## 25 November 2026 — Phase 3
+
+- Standardized the Department Action Slip list, New/Draft form and details using the approved shared headers, tokens, statuses, sections, feedback, uploads and form actions.
+- Preserved list calculations, filter contracts, Pending Action By values and role/workflow conditions. Moved history beneath metadata alongside review actions on desktop and retained mobile stacking/table scrolling.
+- Retained all individual review forms, assignment IDs, completion types, required inputs, upload formats and original recipient behavior; extracted existing interaction scripts into a conditionally loaded asset.
+- Added accessible filter labels, error-summary focus, attachment feedback and a local Actions link.
+- Added 124 synthetic role/state contracts and escaping checks. Full suite: 56 passed, zero failed, five isolated-database skips. Reviewed six responsive sizes, corrected file-panel overflow, and saved before/after desktop plus mobile images.
+- Accepted Create Document and backend/security/storage implementations remain unchanged. Existing uncommitted Pending Action By changes remain separate from this commit.
+- Phase 4 requires explicit approval; no deployment performed.
+
 ## 25 November 2026 — Phase 2
 
 - Standardized Dashboard's four existing metrics and document list filters/tables without changing their source calculations or GET contracts.

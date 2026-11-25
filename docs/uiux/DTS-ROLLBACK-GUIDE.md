@@ -26,6 +26,12 @@ The Phase 2 commit is titled `Standardize dashboard and document management inte
 
 The local pre-Phase-2 snapshot is `C:\Users\HUAWEI\.codex\backups\dts-uiux-phase2-20261125`. Its manifest records HEAD d80faa5 and SHA-256 file hashes. It includes the prior views/assets and unrelated work as recovery evidence; do not restore the entire snapshot over later work. Restore a consistent set of Phase 2 views, shared selection/interaction changes and conditional layout references together when recovering manually.
 
-## Deployment recommendations (all phases)
+## Phase 3 recovery
+
+The Phase 3 commit is titled `Standardize Department Action Slip interfaces`. Revert only that commit to retain approved Phase 2 d78a713, Phase 1 d80faa5 and accepted Create f2c6cf9. Preserve the three unrelated working changes (Pending Action By library, index cell and associated documentation); they were not staged with this phase.
+
+The pre-Phase-3 local snapshot is `C:\Users\HUAWEI\.codex\backups\dts-uiux-phase3-20261125`. It contains original module views, layout references, baseline Create assets, unrelated changes, manifest hashes and existing.patch. It is a recovery aid, not an application/database backup. For manual recovery, restore the three Action Slip views and shared layout references together, then remove only unused phase-specific assets/partial/tests if desired. Do not overwrite unrelated Pending Action By work. No database rollback is required.
+
+## Deployment recommendations
 
 Do not deploy directly to production. Review Phase 1, complete remaining staging gates, deploy a consistent set of PHP/CSS/JS files, verify static assets and authentication under the real CSP, and retain the previous release directory. Follow the same phase-scoped recovery process for later phases.

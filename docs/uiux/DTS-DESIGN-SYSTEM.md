@@ -61,3 +61,9 @@ The dashboard/document views opt into dts-documents.css/js through dtsModule. Do
 Detail upload decoration retains each original input's name, accept and required attributes, derives the extension list from accept, and receives the existing maximum-size constant from the view. Client feedback supplements existing server controls. Original delegation selection/validation/confirmation is retained in the detail asset.
 
 Shared submit progress uses a task boundary so later validation/confirmation listeners can cancel submission before controls are disabled. Error summaries focus the first existing invalid field, falling back to the summary. These opt-in behaviors do not initialize the accepted Create engine.
+
+## Action Slip adapters (Phase 3)
+
+The three Action Slip views opt into dts-action-slips.css/js through dtsModule=action-slips. They reuse shared headers, semantic status presentation, section/error styles and opt-in submit/upload helpers. Original named controls, target visibility, division filtering and recipient validation remain authoritative; the extracted scripts keep those behaviors instead of replacing their workflow-specific selectors.
+
+File decoration wraps each original file input and its implicit label together when applicable, preserving label association, name, required and accept. It supplies the existing maximum-size constant to the shared helper. Long file-format hints wrap inside narrow panels; grid children permit shrinking so the controls do not widen the page. Details keeps Pending Action By prominent and places history under metadata, beside individual action/review panels. Each completion/return form remains separate with its original target fields.

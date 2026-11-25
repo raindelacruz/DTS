@@ -1,4 +1,4 @@
-<?php require_once APPROOT . '/views/layout/header.php'; ?>
+<?php $dtsModule = 'action-slips'; require_once APPROOT . '/views/layout/header.php'; ?>
 
 <?php
 $values = $data['values'] ?? [];
@@ -11,73 +11,23 @@ if (empty($selectedStaffIds) && !empty($values['assigned_staff_id'])) {
 }
 ?>
 
-<style>
-    .staff-picker {
-        border: 1px solid #dbe5ef;
-        border-radius: 0.95rem;
-        background: #fff;
-        overflow: hidden;
-    }
-    .staff-picker.is-invalid {
-        border-color: #dc3545;
-    }
-    .staff-picker-search {
-        border: 0;
-        border-bottom: 1px solid #e2e8f0;
-        border-radius: 0;
-    }
-    .staff-picker-search:focus {
-        box-shadow: none;
-        border-color: #b7c7d8;
-    }
-    .staff-picker-list {
-        max-height: 174px;
-        overflow-y: auto;
-        padding: 0.35rem;
-    }
-    .staff-picker-option {
-        min-height: 54px;
-        display: flex;
-        align-items: center;
-        gap: 0.65rem;
-        padding: 0.62rem 0.7rem;
-        border-radius: 0.65rem;
-        cursor: pointer;
-        transition: background-color 0.15s ease, color 0.15s ease;
-    }
-    .staff-picker-option:hover,
-    .staff-picker-option:has(.form-check-input:checked) {
-        background: #ecfdf5;
-        color: #0f766e;
-    }
-    .staff-picker-empty {
-        display: none;
-        padding: 0.8rem;
-        color: #64748b;
-    }
-    .staff-picker-count {
-        padding: 0.5rem 0.8rem;
-        border-top: 1px solid #e2e8f0;
-        color: #64748b;
-        font-size: 0.85rem;
-    }
-</style>
-
-<div class="page-hero compact">
-    <div>
-        <h1 class="section-title"><?php echo $isStaffDraft ? 'Draft Action Slip' : 'New Action Slip'; ?></h1>
-        <div class="text-muted small mt-1"><?php echo htmlspecialchars($data['next_slip_number'] ?? ''); ?></div>
-    </div>
-    <a href="<?php echo URLROOT; ?>/actionSlips" class="btn btn-outline-secondary">Back</a>
-</div>
-
-<?php if (!empty($data['message'])): ?>
-    <div class="alert alert-danger app-card border-0"><?php echo htmlspecialchars($data['message']); ?></div>
-<?php endif; ?>
-
-<div class="app-card p-4">
-    <form action="<?php echo URLROOT; ?>/actionSlips/store" method="POST" enctype="multipart/form-data" class="row g-3">
+<?php
+$uiHeader=['title'=>$isStaffDraft ? 'Draft Action Slip' : 'New Action Slip','description'=>$data['next_slip_number'] ?? '', 'breadcrumbs'=>[['label'=>'Department Action Slip','url'=>URLROOT.'/actionSlips'],['label'=>'Create']],'actions'=>[['label'=>'Back','url'=>URLROOT.'/actionSlips']]];
+require APPROOT.'/views/components/page_header.php';
+?>
+<div class="das-create" data-das-upload-limit="<?php echo (int) MAX_ATTACHMENT_SIZE_BYTES; ?>">
+    <form action="<?php echo URLROOT; ?>/actionSlips/store" data-dts-form method="POST" enctype="multipart/form-data" class="row g-3" data-dts-unsaved data-current-department="<?php echo (int) ($_SESSION['department_id'] ?? 0); ?>">
         <?php echo csrfInput(); ?>
+        <?php if (!empty($errors) || !empty($data['message'])):
+            $errorLinks=[];
+            $visibleFields=$isStaffDraft ? ['title','date_received','attachment'] : ['title','date_received','deadline','required_action','receiving_level','receiving_department_id','receiving_division_id','attachment'];
+            foreach($errors as $field=>$message) $errorLinks[]=['field'=>$field==='assigned_staff_id' && !$isStaffDraft ? 'staff_search' : (in_array($field,$visibleFields,true) ? $field : ''),'message'=>$message];
+            $uiFeedback=['type'=>'error','title'=>$data['message'] ?? 'Please correct the highlighted fields.','errors'=>$errorLinks,'focus'=>true];
+            require APPROOT.'/views/components/feedback.php';
+        endif; ?>
+        <div class="col-12"><section class="dts-section" aria-labelledby="das-information">
+        <h2 class="dts-section-title" id="das-information"><span class="dts-step">01</span> Action slip information</h2>
+        <p class="form-text">Fields marked * are required.</p><div class="row g-3">
 
         <div class="col-lg-6">
             <label class="form-label fw-semibold">Tracking Number</label>
@@ -124,15 +74,17 @@ if (empty($selectedStaffIds) && !empty($values['assigned_staff_id'])) {
             <input type="file" id="attachment" name="attachment" class="form-control <?php echo isset($errors['attachment']) ? 'is-invalid' : ''; ?>" accept=".pdf,.jpg,.jpeg,.png,.gif,.webp,.doc,.docx,.xls,.xlsx" <?php echo $isStaffDraft ? 'required' : ''; ?>>
             <?php if (isset($errors['attachment'])): ?><div class="invalid-feedback"><?php echo htmlspecialchars($errors['attachment']); ?></div><?php endif; ?>
         </div>
+        </div></section></div>
         <?php if (!$isStaffDraft): ?>
+        <div class="col-12"><section class="dts-section" aria-labelledby="das-routing">
+        <h2 class="dts-section-title" id="das-routing"><span class="dts-step">02</span> Routing and instructions</h2>
+        <div class="row g-3">
         <div class="col-12">
             <label for="remarks" class="form-label fw-semibold">Instruction</label>
             <textarea id="remarks" name="remarks" rows="3" class="form-control"><?php echo htmlspecialchars($values['remarks'] ?? ''); ?></textarea>
         </div>
 
-        <div class="col-12 pt-2">
-            <div class="border-top pt-3"></div>
-        </div>
+
 
         <div class="col-lg-4 col-md-6">
             <label for="receiving_level" class="form-label fw-semibold">Release To</label>
@@ -193,102 +145,18 @@ if (empty($selectedStaffIds) && !empty($values['assigned_staff_id'])) {
             </div>
             <div class="invalid-feedback <?php echo isset($errors['assigned_staff_id']) ? 'd-block' : ''; ?>" data-staff-error><?php echo htmlspecialchars($errors['assigned_staff_id'] ?? 'Select at least one staff member.'); ?></div>
         </div>
+        </div></section></div>
         <?php else: ?>
             <input type="hidden" name="receiving_level" value="Department">
             <input type="hidden" name="required_action" value="">
         <?php endif; ?>
 
-        <div class="col-12 d-flex gap-2 justify-content-end pt-2">
+        <div class="col-12 dts-form-actions">
             <a href="<?php echo URLROOT; ?>/actionSlips" class="btn btn-outline-secondary">Cancel</a>
             <button type="submit" class="btn btn-primary"><?php echo $isStaffDraft ? 'Create Draft' : 'Create Action Slip'; ?></button>
         </div>
     </form>
 </div>
 
-<?php if (!$isStaffDraft): ?>
-<script>
-(() => {
-    const level = document.getElementById('receiving_level');
-    const deptWrap = document.querySelector('[data-department-wrap]');
-    const divisionWrap = document.querySelector('[data-division-wrap]');
-    const staffWrap = document.querySelector('[data-staff-wrap]');
-    const department = document.getElementById('receiving_department_id');
-    const division = document.getElementById('receiving_division_id');
-    const form = document.querySelector('form[action$="/actionSlips/store"]');
-    const staffPicker = document.querySelector('[data-staff-picker]');
-    const staffSearch = document.querySelector('[data-staff-search]');
-    const staffOptions = Array.from(document.querySelectorAll('[data-staff-option]'));
-    const staffChecks = Array.from(document.querySelectorAll('input[name="assigned_staff_ids[]"]'));
-    const staffEmpty = document.querySelector('[data-staff-empty]');
-    const staffCount = document.querySelector('[data-staff-count]');
-    const staffError = document.querySelector('[data-staff-error]');
-    const currentDepartmentId = '<?php echo (int) ($_SESSION['department_id'] ?? 0); ?>';
-
-    function selectedStaffCount() {
-        return staffChecks.filter((input) => input.checked).length;
-    }
-
-    function updateStaffState(showError = false) {
-        const count = selectedStaffCount();
-        staffCount.textContent = count === 1 ? '1 staff selected' : `${count} staff selected`;
-
-        const isStaffTarget = level.value === 'Staff';
-        const isInvalid = isStaffTarget && count === 0 && showError;
-        staffPicker.classList.toggle('is-invalid', isInvalid);
-        staffError.classList.toggle('d-block', isInvalid || staffError.textContent.trim() !== 'Select at least one staff member.');
-    }
-
-    function filterStaffOptions() {
-        const term = staffSearch.value.trim().toLowerCase();
-        let visibleCount = 0;
-
-        staffOptions.forEach((option) => {
-            const isVisible = option.getAttribute('data-staff-name').includes(term);
-            option.style.display = isVisible ? '' : 'none';
-            if (isVisible) {
-                visibleCount++;
-            }
-        });
-
-        staffEmpty.style.display = visibleCount === 0 ? 'block' : 'none';
-    }
-
-    function refreshTargets() {
-        const target = level.value;
-        deptWrap.style.display = target === 'Department' ? '' : 'none';
-        divisionWrap.style.display = target === 'Division' ? '' : 'none';
-        staffWrap.style.display = target === 'Staff' ? '' : 'none';
-        department.required = target === 'Department';
-        division.required = target === 'Division';
-        updateStaffState(false);
-
-        Array.from(division.options).forEach((option) => {
-            if (!option.value) {
-                option.hidden = false;
-                return;
-            }
-            option.hidden = option.getAttribute('data-parent') !== currentDepartmentId;
-            if (option.hidden && option.selected) {
-                division.value = '';
-            }
-        });
-    }
-
-    staffSearch.addEventListener('input', filterStaffOptions);
-    staffChecks.forEach((input) => input.addEventListener('change', () => updateStaffState(false)));
-    form.addEventListener('submit', (event) => {
-        if (level.value === 'Staff' && selectedStaffCount() === 0) {
-            event.preventDefault();
-            updateStaffState(true);
-            staffSearch.focus();
-        }
-    });
-
-    level.addEventListener('change', refreshTargets);
-    filterStaffOptions();
-    refreshTargets();
-})();
-</script>
-<?php endif; ?>
 
 <?php require_once APPROOT . '/views/layout/footer.php'; ?>
