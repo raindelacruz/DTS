@@ -1,0 +1,10 @@
+.dts-profile { min-width:0; }
+.dts-profile > .row { align-items:start; --bs-gutter-x:16px; --bs-gutter-y:16px; }
+.dts-profile .row > * { min-width:0; }
+.dts-profile .app-card.p-4 { padding:16px !important; border-radius:var(--dts-radius); box-shadow:none; overflow-wrap:anywhere; }
+.dts-profile .dts-section-title { margin-bottom:12px; }
+.dts-profile form .row { --bs-gutter-x:16px; --bs-gutter-y:16px; }
+.dts-profile .alert { border:1px solid var(--dts-border) !important; border-radius:var(--dts-radius); }
+.dts-profile .alert-danger { color:var(--dts-danger); background:var(--dts-danger-bg); }
+.dts-profile .alert-success { color:var(--dts-success); background:var(--dts-success-bg); }
+@media(max-width:1199.98px) { .dts-profile input[type=password] { min-width:0; } .dts-profile form .col-md-4 { width:100%; } }

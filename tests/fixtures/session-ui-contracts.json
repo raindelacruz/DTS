@@ -1,0 +1,529 @@
+{
+    "auth/login/normal": {
+        "forms": "7d1a2041c7d0faa2907a6dce6711a75ab749e7356a2ae483b1c451d1538e3aba",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/auth/register",
+            "http://localhost/DTS/public/auth/forgotPassword"
+        ],
+        "unassociated": [],
+        "routes": [
+            ""
+        ],
+        "csrf_contexts": [
+            "login"
+        ],
+        "verification": [],
+        "inline_scripts": "8028fac077f8e3f97c090bd9de63f29c8daa8f798f9c234d44a274f2d285bf2b",
+        "protected_enrollment": 0
+    },
+    "auth/login/errors": {
+        "forms": "7d1a2041c7d0faa2907a6dce6711a75ab749e7356a2ae483b1c451d1538e3aba",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/auth/register",
+            "http://localhost/DTS/public/auth/forgotPassword"
+        ],
+        "unassociated": [],
+        "routes": [
+            ""
+        ],
+        "csrf_contexts": [
+            "login"
+        ],
+        "verification": [],
+        "inline_scripts": "8028fac077f8e3f97c090bd9de63f29c8daa8f798f9c234d44a274f2d285bf2b",
+        "protected_enrollment": 0
+    },
+    "auth/login/feedback": {
+        "forms": "7d1a2041c7d0faa2907a6dce6711a75ab749e7356a2ae483b1c451d1538e3aba",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/auth/register",
+            "http://localhost/DTS/public/auth/forgotPassword"
+        ],
+        "unassociated": [],
+        "routes": [
+            ""
+        ],
+        "csrf_contexts": [
+            "login"
+        ],
+        "verification": [],
+        "inline_scripts": "8028fac077f8e3f97c090bd9de63f29c8daa8f798f9c234d44a274f2d285bf2b",
+        "protected_enrollment": 0
+    },
+    "auth/register/normal": {
+        "forms": "dc382dbcef7a9947b8e5fddf51747cfebf7182bb96a23566caca9665c2c788ad",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/auth/login"
+        ],
+        "unassociated": [],
+        "routes": [
+            ""
+        ],
+        "csrf_contexts": [
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "31910337455e153ae5e6059459ab2f864776d6f96208cd3fa027909bbce1ab56",
+        "protected_enrollment": 0
+    },
+    "auth/register/invitation": {
+        "forms": "bfc8a37f23e3d441f1bafd14a00a2f2b803b43aa2ad9c7f45449be0c994e7707",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/auth/login"
+        ],
+        "unassociated": [],
+        "routes": [
+            ""
+        ],
+        "csrf_contexts": [
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "31910337455e153ae5e6059459ab2f864776d6f96208cd3fa027909bbce1ab56",
+        "protected_enrollment": 0
+    },
+    "auth/register/errors": {
+        "forms": "dc382dbcef7a9947b8e5fddf51747cfebf7182bb96a23566caca9665c2c788ad",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/auth/login"
+        ],
+        "unassociated": [],
+        "routes": [
+            ""
+        ],
+        "csrf_contexts": [
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "31910337455e153ae5e6059459ab2f864776d6f96208cd3fa027909bbce1ab56",
+        "protected_enrollment": 0
+    },
+    "auth/register/invitation-errors": {
+        "forms": "bfc8a37f23e3d441f1bafd14a00a2f2b803b43aa2ad9c7f45449be0c994e7707",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/auth/login"
+        ],
+        "unassociated": [],
+        "routes": [
+            ""
+        ],
+        "csrf_contexts": [
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "31910337455e153ae5e6059459ab2f864776d6f96208cd3fa027909bbce1ab56",
+        "protected_enrollment": 0
+    },
+    "auth/mfa/normal": {
+        "forms": "12d9552ad8ad5ab0502d54963ad40ec724beac3ab95dbcc3cc38747c43c448b4",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [],
+        "unassociated": [],
+        "routes": [
+            ""
+        ],
+        "csrf_contexts": [
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "auth/mfa/errors": {
+        "forms": "12d9552ad8ad5ab0502d54963ad40ec724beac3ab95dbcc3cc38747c43c448b4",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [],
+        "unassociated": [],
+        "routes": [
+            ""
+        ],
+        "csrf_contexts": [
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "auth/mfa_setup/normal": {
+        "forms": "e914570cf1f657effeb99e2c0d628e21f8b569b9ec639fe3b576f9a8ace88197",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [],
+        "unassociated": [],
+        "routes": [
+            ""
+        ],
+        "csrf_contexts": [
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "4c81f65f81f14ffb2c43196d795fecc277060db77edb57a2fafc267599e391d7",
+        "protected_enrollment": 0
+    },
+    "auth/mfa_setup/qr-image": {
+        "forms": "e914570cf1f657effeb99e2c0d628e21f8b569b9ec639fe3b576f9a8ace88197",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [],
+        "unassociated": [],
+        "routes": [
+            ""
+        ],
+        "csrf_contexts": [
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "auth/mfa_setup/errors": {
+        "forms": "e914570cf1f657effeb99e2c0d628e21f8b569b9ec639fe3b576f9a8ace88197",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [],
+        "unassociated": [],
+        "routes": [
+            ""
+        ],
+        "csrf_contexts": [
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "4c81f65f81f14ffb2c43196d795fecc277060db77edb57a2fafc267599e391d7",
+        "protected_enrollment": 0
+    },
+    "auth/forgot_password/normal": {
+        "forms": "a9d7e145dadc7bc2efdc4f6e508c4258266c2c19d4c81610bce33880d694502d",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/auth/login"
+        ],
+        "unassociated": [],
+        "routes": [
+            ""
+        ],
+        "csrf_contexts": [
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "auth/forgot_password/disabled": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/auth/login"
+        ],
+        "unassociated": [],
+        "routes": [],
+        "csrf_contexts": [],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "auth/forgot_password/sent": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/auth/login"
+        ],
+        "unassociated": [],
+        "routes": [],
+        "csrf_contexts": [],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "auth/forgot_password/development": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/auth/resetPassword/synthetic-token",
+            "http://localhost/DTS/public/auth/login"
+        ],
+        "unassociated": [],
+        "routes": [],
+        "csrf_contexts": [],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "auth/reset_password/normal": {
+        "forms": "a337a35218632ed7b942146a95006c959d1e90ff7bd394bd01a75997f1db30c5",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [],
+        "unassociated": [],
+        "routes": [
+            ""
+        ],
+        "csrf_contexts": [
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "auth/reset_password/errors": {
+        "forms": "a337a35218632ed7b942146a95006c959d1e90ff7bd394bd01a75997f1db30c5",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [],
+        "unassociated": [],
+        "routes": [
+            ""
+        ],
+        "csrf_contexts": [
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "auth/reset_password/invalid": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [],
+        "unassociated": [],
+        "routes": [],
+        "csrf_contexts": [],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "auth/reset_password/expired": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [],
+        "unassociated": [],
+        "routes": [],
+        "csrf_contexts": [],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "auth/reset_password/unavailable": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [],
+        "unassociated": [],
+        "routes": [],
+        "csrf_contexts": [],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "users/profile/normal": {
+        "forms": "236f04a9ccbba31cfc0e728a4dc7668af611d5c03637c9270ef0f1e965b2c960",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/dashboard"
+        ],
+        "unassociated": [],
+        "routes": [
+            "http://localhost/DTS/public/users/updateProfile",
+            "http://localhost/DTS/public/users/updatePassword"
+        ],
+        "csrf_contexts": [
+            "default",
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "users/profile/mfa-off": {
+        "forms": "236f04a9ccbba31cfc0e728a4dc7668af611d5c03637c9270ef0f1e965b2c960",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/auth/mfaSetup",
+            "http://localhost/DTS/public/dashboard"
+        ],
+        "unassociated": [],
+        "routes": [
+            "http://localhost/DTS/public/users/updateProfile",
+            "http://localhost/DTS/public/users/updatePassword"
+        ],
+        "csrf_contexts": [
+            "default",
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "users/profile/profile-errors": {
+        "forms": "236f04a9ccbba31cfc0e728a4dc7668af611d5c03637c9270ef0f1e965b2c960",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/dashboard"
+        ],
+        "unassociated": [],
+        "routes": [
+            "http://localhost/DTS/public/users/updateProfile",
+            "http://localhost/DTS/public/users/updatePassword"
+        ],
+        "csrf_contexts": [
+            "default",
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "users/profile/password-errors": {
+        "forms": "236f04a9ccbba31cfc0e728a4dc7668af611d5c03637c9270ef0f1e965b2c960",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/dashboard"
+        ],
+        "unassociated": [],
+        "routes": [
+            "http://localhost/DTS/public/users/updateProfile",
+            "http://localhost/DTS/public/users/updatePassword"
+        ],
+        "csrf_contexts": [
+            "default",
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "users/profile/feedback": {
+        "forms": "236f04a9ccbba31cfc0e728a4dc7668af611d5c03637c9270ef0f1e965b2c960",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/dashboard"
+        ],
+        "unassociated": [],
+        "routes": [
+            "http://localhost/DTS/public/users/updateProfile",
+            "http://localhost/DTS/public/users/updatePassword"
+        ],
+        "csrf_contexts": [
+            "default",
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "users/profile/long": {
+        "forms": "fe5648e5e12da45b69a1fb4533e0d24b8a2d21f821ead94fac207e19726ad775",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/dashboard"
+        ],
+        "unassociated": [],
+        "routes": [
+            "http://localhost/DTS/public/users/updateProfile",
+            "http://localhost/DTS/public/users/updatePassword"
+        ],
+        "csrf_contexts": [
+            "default",
+            "default"
+        ],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "verification/verify/normal": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [],
+        "unassociated": [],
+        "routes": [],
+        "csrf_contexts": [],
+        "verification": [
+            "Document No.\n                        TEST-2026-001",
+            "Title\n                        Synthetic verification record",
+            "Type\n                        Memorandum",
+            "Origin Department\n                        Synthetic Department",
+            "Created\n                        Nov 25, 2026 09:00 AM",
+            "Status\n                        Released"
+        ],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "verification/verify/authorized": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [],
+        "unassociated": [],
+        "routes": [],
+        "csrf_contexts": [],
+        "verification": [
+            "Document No.\n                        TEST-2026-001",
+            "Title\n                        Synthetic verification record",
+            "Type\n                        Memorandum",
+            "Origin Department\n                        Synthetic Department",
+            "Created\n                        Nov 25, 2026 09:00 AM",
+            "Status\n                        Released",
+            "Destination\n                            Private destination marker",
+            "Released\n                            Nov 25, 2026 10:00 AM",
+            "Particulars\n                            Private particulars marker"
+        ],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "verification/verify/invalid": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [],
+        "unassociated": [],
+        "routes": [],
+        "csrf_contexts": [],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "verification/verify/long": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [],
+        "unassociated": [],
+        "routes": [],
+        "csrf_contexts": [],
+        "verification": [
+            "Document No.\n                        TEST-2026-001",
+            "Title\n                        Synthetic document title Synthetic document title Synthetic document title Synthetic document title Synthetic document title Synthetic document title Synthetic document title Synthetic document title Synthetic document title Synthetic document title Synthetic document title Synthetic document title",
+            "Type\n                        Memorandum",
+            "Origin Department\n                        Synthetic Department",
+            "Created\n                        Nov 25, 2026 09:00 AM",
+            "Status\n                        Released"
+        ],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "errors/server/normal": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/dashboard"
+        ],
+        "unassociated": [],
+        "routes": [],
+        "csrf_contexts": [],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "errors/server/anonymous": {
+        "forms": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "links": [
+            "http://localhost/DTS/public/auth/login"
+        ],
+        "unassociated": [],
+        "routes": [],
+        "csrf_contexts": [],
+        "verification": [],
+        "inline_scripts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "protected_enrollment": 0
+    },
+    "_front_controller_prefix": "5ae0d254ef8f7552bb0667a40fa96d8c628b1317d3cb4a339448a08fadb05e41"
+}

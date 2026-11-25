@@ -7,49 +7,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        body {
-            margin: 0; min-height: 100vh; font-family: 'Plus Jakarta Sans', sans-serif; display: grid; place-items: center; padding: 28px; color: #0f172a;
-            background: radial-gradient(circle at top left, rgba(15, 118, 110, 0.16), transparent 24%), radial-gradient(circle at bottom right, rgba(245, 158, 11, 0.14), transparent 24%), linear-gradient(135deg, #f8fbfd 0%, #e8f1f6 100%);
-        }
-        .auth-card {
-            width: 100%; max-width: 700px; padding: 36px; border-radius: 30px; background: rgba(255,255,255,0.92);
-            box-shadow: 0 30px 60px rgba(15, 23, 42, 0.12); backdrop-filter: blur(18px);
-        }
-        .auth-brand { display: flex; align-items: center; justify-content: center; gap: 14px; margin-bottom: 26px; text-align: left; }
-        .auth-brand img { width: 92px; height: 92px; object-fit: contain; }
-        .auth-brand h1 { margin: 0; font-size: 1.7rem; line-height: 1.15; }
-        .auth-help {
-            background: #eff6ff; border: 1px solid #cfe0ff; color: #1e3a8a;
-            border-radius: 16px; padding: 14px 16px; margin-bottom: 18px; line-height: 1.5; font-size: 0.94rem;
-        }
-        .alert { padding: 12px 14px; border-radius: 14px; margin-bottom: 16px; font-size: 0.95rem; }
-        .alert-danger { background: #fee2e2; color: #991b1b; }
-        .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-        .field { margin-bottom: 14px; }
-        .field label { display: block; margin-bottom: 8px; font-size: 0.92rem; font-weight: 700; color: #334155; }
-        .field input, .field select {
-            width: 100%; padding: 14px 16px; border-radius: 16px; border: 1px solid #dbe4ee; font: inherit; box-sizing: border-box; background: white;
-        }
-        .field input.is-invalid, .field select.is-invalid { border-color: #dc2626; background: #fff7f7; }
-        .field input:focus, .field select:focus { outline: none; border-color: rgba(15, 118, 110, 0.55); box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.1); }
-        .field-error { margin-top: 6px; color: #b91c1c; font-size: 0.85rem; }
-        .btn-primary {
-            width: 100%; border: 0; border-radius: 16px; padding: 14px 18px; font: inherit; font-weight: 800; color: white; cursor: pointer;
-            background: linear-gradient(135deg, #0f766e 0%, #164e63 100%); box-shadow: 0 18px 32px rgba(15, 118, 110, 0.18); margin-top: 6px;
-        }
-        .auth-link { margin-top: 18px; text-align: center; color: #64748b; font-size: 0.94rem; }
-        .auth-link a { color: #0f766e; font-weight: 700; text-decoration: none; }
-        @media (max-width: 700px) { .form-grid { grid-template-columns: 1fr; } .auth-brand { flex-direction: column; text-align: center; } }
-    </style>
+    <?php require APPROOT.'/views/layout/public_head.php'; ?>
 </head>
-<body>
-    <div class="auth-card">
+<body class="dts-auth dts-auth-register">
+<a class="dts-public-skip" href="#dts-public-content">Skip to form</a>
+    <main class="auth-card" id="dts-public-content">
         <div class="auth-brand">
             <img src="<?php echo URLROOT; ?>/assets/logo-nfa-da.jpg" alt="NFA Logo">
             <h1><?php echo SITENAME; ?></h1>
         </div>
 
+        <h2 class="dts-auth-title">Create an account</h2>
         <div class="auth-help">Provide your ID number, name, department, and active email address. Your registration stays inactive until an administrator verifies the account.<?php if (!empty($data['invitation_required'])): ?> Use the employee details supplied with your invitation. Contact your system administrator if you need an invitation or assistance.<?php endif; ?></div>
 
         <?php if (!empty($data['message'])): ?>
@@ -133,7 +101,7 @@
         <div class="auth-link">
             <a href="<?php echo URLROOT; ?>/auth/login">Back to Login</a>
         </div>
-    </div>
+    </main>
     <script>
         (function () {
             const search = document.getElementById('department_search');

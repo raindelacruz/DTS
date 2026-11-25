@@ -4,101 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Document Verification</title>
-    <style>
-        body {
-            margin: 0;
-            min-height: 100vh;
-            padding: 24px;
-            background: linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%);
-            color: #0f172a;
-            font-family: Arial, sans-serif;
-        }
-        .verify-card {
-            max-width: 760px;
-            margin: 0 auto;
-            background: rgba(255, 255, 255, 0.96);
-            border: 1px solid #dbe3ee;
-            border-radius: 24px;
-            box-shadow: 0 24px 44px rgba(15, 23, 42, 0.08);
-            overflow: hidden;
-        }
-        .verify-head {
-            padding: 28px 28px 18px;
-            background: linear-gradient(135deg, rgba(15, 118, 110, 0.12), rgba(14, 116, 144, 0.08));
-            border-bottom: 1px solid #dbe3ee;
-        }
-        .verify-head h1 {
-            margin: 0 0 8px;
-            font-size: 28px;
-        }
-        .verify-head p {
-            margin: 0;
-            color: #475569;
-            line-height: 1.6;
-        }
-        .verify-body {
-            padding: 28px;
-        }
-        .verify-status {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 22px;
-            padding: 10px 14px;
-            border-radius: 999px;
-            font-weight: 700;
-            background: #dcfce7;
-            color: #166534;
-        }
-        .verify-status.invalid {
-            background: #fee2e2;
-            color: #991b1b;
-        }
-        .detail-grid {
-            display: grid;
-            gap: 16px;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-        }
-        .detail-card {
-            padding: 16px 18px;
-            border: 1px solid #e2e8f0;
-            border-radius: 16px;
-            background: #f8fafc;
-        }
-        .detail-card .label {
-            margin-bottom: 8px;
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
-            color: #64748b;
-        }
-        .detail-card .value {
-            font-size: 16px;
-            font-weight: 700;
-            line-height: 1.45;
-        }
-        .detail-card .value.muted {
-            color: #475569;
-            font-weight: 500;
-        }
-        .verify-note {
-            margin-top: 22px;
-            padding: 16px 18px;
-            border-radius: 16px;
-            background: #eff6ff;
-            color: #1e3a8a;
-            line-height: 1.6;
-        }
-        .verify-note.warning {
-            background: #fff7ed;
-            color: #9a3412;
-        }
-    </style>
+    <?php require APPROOT.'/views/layout/public_head.php'; ?>
 </head>
-<body>
-    <div class="verify-card">
-        <div class="verify-head">
+<body class="dts-auth dts-auth-verify">
+    <main class="verify-card" id="dts-public-content">
+        <div class="verify-head"><?php require APPROOT.'/views/layout/public_brand.php'; ?>
             <h1>Document Verification</h1>
             <p>This page confirms whether the scanned QR token matches a document issued by the DTS. Public users see basic verification details only.</p>
         </div>
@@ -165,6 +75,6 @@
                 </div>
             <?php endif; ?>
         </div>
-    </div>
+    </main>
 </body>
 </html>

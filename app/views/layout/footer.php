@@ -8,5 +8,6 @@
 <?php if (in_array($dtsModule ?? '', ['documents', 'dashboard'], true)): ?><script src="<?php echo URLROOT; ?>/assets/dts-documents.js" defer></script><?php endif; ?>
 <?php if (!empty($dtsDocumentDetail)): ?><script src="<?php echo URLROOT; ?>/assets/dts-document-details.js" defer></script><?php endif; ?>
 <?php if (($dtsModule ?? '') === 'action-slips'): ?><script src="<?php echo URLROOT; ?>/assets/dts-action-slips.js" defer></script><?php endif; ?>
+<?php if (($dtsModule ?? '') === 'profile'): ?><script src="<?php echo URLROOT; ?>/assets/dts-auth.js" defer></script><?php endif; ?>
 </body>
 </html>

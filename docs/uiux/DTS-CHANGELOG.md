@@ -1,5 +1,16 @@
 # DTS UI/UX changelog
 
+## 25 November 2026 — Phase 5
+
+- Standardized profile, login, registration, MFA challenge/setup, reset request/completion, document verification and the generic server-error presentation using shared local tokens and baseline styling.
+- Added public head/brand partials without authenticated-shell queries, standalone auth CSS, scoped profile CSS and presentation-only error associations/focus. Added explicit labels to previously unlabeled reset/profile controls.
+- Retained all native form payloads, CSRF contexts, required/autocomplete/pattern constraints, remember-device defaults, invitation/reset branches and QR/manual-key guards. Existing inline password-toggle, office-mapping and QR scripts match after newline normalization.
+- Preserved the exact public/authorized verification field sets. Development reset links remain hidden in production mode.
+- Extracted only the generic 500 HTML into errors/server.php; retained the front controller's headers, session setup, exception handling, logging, redirects and HTTP 500 status.
+- Added 33 baseline state contracts and public/production/error-prefix boundary tests. Full suite: 60 passed, zero failed, five isolated-database skips. All 114 responsive checks passed; saved eighteen desktop before/after and three mobile images.
+- Accepted Create, auth controllers/helpers, unrelated Pending Action By work and database content remain unchanged. No real authentication/account mutations or deployment performed.
+- Phase 6 requires explicit approval.
+
 ## 25 November 2026 — Phase 4
 
 - Standardized the five existing user/department administrative views using shared headers, sections, statuses, feedback and a conditionally loaded administration stylesheet.

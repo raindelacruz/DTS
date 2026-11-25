@@ -38,6 +38,12 @@ The Phase 4 commit is titled `Standardize user and department administration int
 
 The pre-Phase-4 snapshot is `C:\Users\HUAWEI\.codex\backups\dts-uiux-phase4-20261125`. It contains the original five administrative views, profile view, layout references, unchanged administrator identity helper, accepted Create assets, unrelated work, manifest hashes and existing.patch. Restore the five administrative views and conditional header reference together when recovering manually. Remove only unused phase-specific CSS/feedback partial/tests afterward if desired. Do not overwrite auth_helper.php, profile or unrelated work. No database migration, data import or rollback is required.
 
+## Phase 5 recovery
+
+The Phase 5 commit is titled `Standardize profile authentication verification and error interfaces`. Revert only that commit to retain approved Phase 4 5799570 and earlier phases. Preserve the three unrelated Pending Action By working changes. No database migration or rollback is involved.
+
+The pre-Phase-5 snapshot is `C:\Users\HUAWEI\.codex\backups\dts-uiux-phase5-20261125`. It includes the original session/public/profile views, complete front controller, layout references, authentication controllers/helper, accepted Create assets, unrelated files, manifest hashes and existing.patch. For manual recovery, restore the six auth views, profile, verification, public/index.php and conditional layout references together. The old front controller embeds the generic 500 HTML; restore that reference before removing the new error view or public partials/assets. Do not overwrite unchanged controllers/helpers or unrelated work. Review later changes before applying any revert.
+
 ## Deployment recommendations (all phases)
 
 Do not deploy directly to production. Review completed phases, complete remaining staging gates, deploy a consistent set of PHP/CSS/JS files, verify static assets and authentication under the real CSP, and retain the previous release directory. Follow the same phase-scoped recovery process for later phases.

@@ -4,24 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Set up MFA - <?php echo htmlspecialchars(SITENAME); ?></title>
-    <style>
-        body{font-family:Arial,sans-serif;background:#f1f5f9;display:grid;place-items:center;min-height:100vh;margin:0}
-        .card{background:#fff;padding:32px;border-radius:16px;max-width:560px;width:calc(100% - 48px);box-shadow:0 16px 40px #0f172a18}
-        .qr{display:flex;justify-content:center;margin:20px 0;min-height:260px;align-items:center}
-        .qr img,.qr svg{width:min(260px,100%);height:auto;border:1px solid #e2e8f0;border-radius:8px;padding:12px;background:#fff;box-sizing:border-box}
-        .qr-fallback{color:#64748b;text-align:center}
-        code{display:block;padding:12px;background:#f8fafc;overflow-wrap:anywhere}
-        input,button{box-sizing:border-box;width:100%;padding:12px;margin-top:10px;border-radius:8px}
-        input{border:1px solid #cbd5e1}
-        .check{display:flex;gap:10px;align-items:center;margin:12px 0}
-        .check input{width:auto;margin:0}
-        .check label{font-size:.95rem}
-        button{border:0;background:#0f766e;color:#fff;font-weight:700}
-        .error{color:#b91c1c}
-    </style>
+    <?php require APPROOT.'/views/layout/public_head.php'; ?>
 </head>
-<body>
-<main class="card">
+<body class="dts-auth dts-auth-mfa_setup">
+<main class="card" id="dts-public-content"><?php require APPROOT.'/views/layout/public_brand.php'; ?>
     <h1>Secure your account</h1>
     <p>Scan this QR code with Google Authenticator, Microsoft Authenticator, Authy, or another TOTP authenticator app.</p>
 

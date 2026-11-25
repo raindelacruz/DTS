@@ -8,8 +8,8 @@
 | 1 | Shared tokens/components/application shell and regression testing | Approved; d80faa5 |
 | 2 | Dashboard and document management | Approved; d78a713 |
 | 3 | Department Action Slip presentation | Approved; ab71afe |
-| 4 | Existing user/department administrative interfaces | Implemented; awaiting review |
-| 5 | Existing profile/authentication/verification/error interfaces; reporting only if an existing applicable interface is found | Requires explicit approval |
+| 4 | Existing user/department administrative interfaces | Approved; 5799570 |
+| 5 | Existing profile/authentication/verification/error interfaces; reporting only if an existing applicable interface is found | Implemented; awaiting review |
 | 6 | System-wide quality assurance and release package | Requires explicit approval |
 
 ## Phase 1 changes
@@ -28,10 +28,14 @@ Preserved Pending Action By, parallel assignments and target-specific completion
 
 ## Phase 4 changes
 
-Standardized existing User Management, User Details and department list/create/details views. Retained separate protected submissions, the unchanged administrator identity helper and access-change history. Preserved division/unit external form associations, canonical values, codes, release restrictions and relationships. See DTS-PHASE4-RESULTS.md. Phase 5 remains gated on explicit approval.
+Standardized existing User Management, User Details and department list/create/details views. Retained separate protected submissions, the unchanged administrator identity helper and access-change history. Preserved division/unit external form associations, canonical values, codes, release restrictions and relationships. See DTS-PHASE4-RESULTS.md.
+
+## Phase 5 changes
+
+Standardized profile, six standalone authentication views, public/authorized document verification and the existing generic 500 page. Retained native forms, CSRF contexts, invitation/reset/MFA branches, public fields and existing interaction scripts. Extracted only the generic 500 HTML from the front controller into a view; security headers, redirects, logging and status handling remain unchanged. See DTS-PHASE5-RESULTS.md. Phase 6 remains gated on explicit approval.
 
 ## Future phases
 
-Phase 5: retain authentication challenges, enumeration resistance, lockout policies, MFA replay protection, trusted-device scope and reset token semantics. Existing public verification fields must remain unchanged.
+Phase 6: complete system-wide quality assurance and the release package after approval, including remaining staging/security/CSP/assistive-technology checks. No automatic deployment.
 
 Each phase must include its own screenshot review, role-based contract checks, functional/security results, limitations, rollback instructions and approval. No automatic transition or direct production deployment.

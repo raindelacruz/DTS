@@ -45,28 +45,5 @@ try {
     ]);
 
     http_response_code(500);
-    ?>
-    <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title><?php echo htmlspecialchars(SITENAME, ENT_QUOTES, 'UTF-8'); ?></title>
-        <style>
-            body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: Arial, sans-serif; background: #f8fafc; color: #0f172a; padding: 24px; }
-            .card { max-width: 520px; background: #fff; border-radius: 18px; box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08); padding: 28px; }
-            h1 { margin-top: 0; font-size: 1.5rem; }
-            p { line-height: 1.5; color: #475569; }
-            a { color: #0f766e; font-weight: 700; text-decoration: none; }
-        </style>
-    </head>
-    <body>
-        <div class="card">
-            <h1>Something went wrong</h1>
-            <p>We couldn't complete your request right now. The issue has been logged, and no internal details were exposed.</p>
-            <p><a href="<?php echo htmlspecialchars(isset($_SESSION['user_id']) ? URLROOT . '/dashboard' : URLROOT . '/auth/login', ENT_QUOTES, 'UTF-8'); ?>">Continue</a></p>
-        </div>
-    </body>
-    </html>
-    <?php
+    require APPROOT . '/views/errors/server.php';
 }

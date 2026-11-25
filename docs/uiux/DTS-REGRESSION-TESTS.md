@@ -1,5 +1,7 @@
 # DTS UI/UX regression results
 
+Phase 5 results: [DTS-PHASE5-RESULTS.md](DTS-PHASE5-RESULTS.md). The suite now has 60 passes, zero failures and five isolated-database skips. Added 33 session/public presentation contracts and production reset-link, verification privacy, escaping and front-controller prefix checks. Earlier phase results remain historical.
+
 Phase 4 results: [DTS-PHASE4-RESULTS.md](DTS-PHASE4-RESULTS.md). The suite now has 58 passes, zero failures and five isolated-database skips, including 78 administrative form/table/helper contracts and external row-input ownership checks. Earlier phase results below remain historical.
 
 Phase 3 results: [DTS-PHASE3-RESULTS.md](DTS-PHASE3-RESULTS.md). The suite now has 56 passes, zero failures and five isolated-database skips, including 124 Action Slip role/state contract cases. Phase 1/2 evidence below remains historical.

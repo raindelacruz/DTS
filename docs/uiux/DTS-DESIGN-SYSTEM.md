@@ -52,7 +52,7 @@ The original client pagination keeps ten rows per page and the same selector/dat
 
 ## Remaining work
 
-Phase 2 adds document form adapters, history layouts and presentation status mappings. Authentication styles and more extensive screen-reader/contrast audits belong to subsequent approved phases. Do not replace the accepted Create engine merely to remove duplication before an adapter has equivalent regression coverage.
+Phase 2 adds document form adapters, history layouts and presentation status mappings. Phase 5 adds authentication presentation. More extensive screen-reader/contrast audits belong to Phase 6 once approved. Do not replace the accepted Create engine merely to remove duplication before an adapter has equivalent regression coverage.
 
 ## Document module adapters (Phase 2)
 
@@ -73,3 +73,11 @@ File decoration wraps each original file input and its implicit label together w
 The five user/department administrative views opt into dts-administration.css through dtsModule=administration. No new JavaScript asset is required. Headers, feedback, headings and status labels use shared presentation components/styles. User Details retains each protected form and its original adminActionInputs call; its markup/helper, challenge generation, fields, autocomplete/pattern/required constraints and native confirmations are unchanged. Protected forms do not opt into generic form snapshots or submit-state helpers.
 
 Department forms use the existing opt-in form helper; only Add Department requests the unsaved warning. A module feedback partial maps original form-state error keys to the original field IDs. Division/unit row inputs retain their form attributes and row form IDs; accessible labels identify the office and field without introducing named controls. Native validation and external input ownership remain authoritative. Tables scroll within their panels, and unit release remains a read-only Disabled status.
+
+## Session/public presentation (Phase 5)
+
+Standalone authentication, verification and server-error views load public_head.php: local tokens, dts-auth.css and dts-auth.js. public_brand.php uses the existing local NFA logo. These partials do not initialize sessions, query notifications, invoke controllers or expose authenticated-shell content. Existing login/register font references are retained; no new external dependency is introduced. The 500 view is required only after the existing error logging and HTTP 500 status.
+
+Profile opts into dts-profile.css and the same presentation helper through dtsModule=profile. Native profile/password/authentication forms remain independent and outside generic form snapshots/progress handling. dts-auth.js reads markup to associate existing errors, set semantic message roles and focus the existing autofocus/invalid/error target. It does not read credential values, store form state, intercept submissions, make requests or alter validation policy. MFA code errors are associated with the original autofocus field. The original inline password visibility, registration office mapping and local QR scripts remain intact.
+
+All original reset/invitation/remember-device/manual-key/QR display branches remain authoritative. Verification retains six public fields and the original authorized extension fields; styling must never decide document access. The generic server-error view displays only the original safe copy and Continue destination.
