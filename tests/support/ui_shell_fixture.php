@@ -42,6 +42,13 @@ function uiFixtureComponents() {
     echo '</tbody></table></div></div>';
     return ob_get_clean();
 }
+if (($argv[1] ?? '') === 'status-tones') {
+    ob_start();
+    foreach(['documents','action_slips'] as $module) foreach(['Returned','Cancelled'] as $status) {
+        $documentStatus=$status; require APPROOT.'/views/'.$module.'/_status.php';
+    }
+    echo json_encode(['html'=>ob_get_clean()]); exit;
+}
 if (($argv[1] ?? '') === 'inspect') {
     $out=[];
     foreach (['admin','manager','staff','custodian'] as $role) {
