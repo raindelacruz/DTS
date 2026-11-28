@@ -83,11 +83,7 @@ require APPROOT.'/views/components/page_header.php';
                             </td>
                             <td><?php echo htmlspecialchars($slip['required_action']); ?></td>
                             <td><?php require APPROOT.'/views/action_slips/_status.php'; ?></td>
-                            <td class="text-break">
-                                <?php foreach (($slip['pending_action_names'] ?? [$slip['pending_action_by'] ?? 'Responsible person unavailable']) ?: ['No pending action'] as $pendingName): ?>
-                                    <div><?php echo htmlspecialchars($pendingName, ENT_QUOTES, 'UTF-8'); ?></div>
-                                <?php endforeach; ?>
-                            </td>
+                            <td class="text-break"><?php echo htmlspecialchars($slip['pending_action_by'] ?? 'Responsible person unavailable', ENT_QUOTES, 'UTF-8'); ?></td>
                             <td><?php echo !empty($slip['deadline']) ? htmlspecialchars(date('M d, Y', strtotime($slip['deadline']))) : '<span class="text-muted">-</span>'; ?></td>
                             <td class="text-end"><a href="<?php echo URLROOT; ?>/actionSlips/show/<?php echo (int) $slip['id']; ?>" class="btn btn-sm btn-outline-primary">View</a></td>
                         </tr>

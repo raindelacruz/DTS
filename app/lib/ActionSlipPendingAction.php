@@ -29,6 +29,9 @@ class ActionSlipPendingAction
             if ($firstNamesOnly) {
                 $name = trim((string) ($user['firstname'] ?? ''));
             }
+            $name = function_exists('mb_convert_case')
+                ? mb_convert_case($name, MB_CASE_TITLE, 'UTF-8')
+                : ucwords(strtolower($name));
             $names[(int) $userId] = $name !== '' ? $name : 'Responsible person unavailable';
         };
         $addManagers = static function ($officeId) use ($people, $addPerson, &$names) {

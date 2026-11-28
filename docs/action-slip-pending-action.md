@@ -23,9 +23,10 @@ records; it does not change database schema, permissions, or completion rules.
 
 Names are escaped in both views. The list loads assignment data in a batch after
 the existing visibility/pagination query, rather than querying each slip separately.
-The list shows each pending person's first name on its own line, replacing the
+The list shows pending first names separated by a comma and space, replacing the
 Current Owner and Assigned Staff columns. Compound first names such as Maria Luisa
-are preserved. The details page keeps full names. Both the slip title and the View
+are preserved. The details page keeps full names. Both views use title case for
+names (for example, Gary and Armin Jazmines). Both the slip title and the View
 button open its details.
 
 Behavioral coverage: `tests/ActionSlipPendingActionTest.php`.
