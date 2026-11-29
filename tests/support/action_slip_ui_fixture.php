@@ -74,6 +74,14 @@ function slipUiPage($view,$data,$baseline=false) {
     return $page;
 }
 set_error_handler(static function($severity,$message,$file,$line){ if(error_reporting()&$severity) throw new ErrorException($message,0,$severity,$file,$line); });
+if (($argv[1] ?? '') === 'metrics') {
+    $visibility=[];
+    foreach (['admin','manager','staff','custodian',''] as $role) {
+        $html=slipUiBody('index',slipUiData($role));
+        $visibility[$role]=str_contains($html,'class="das-metrics"');
+    }
+    echo json_encode($visibility,JSON_THROW_ON_ERROR); exit;
+}
 $mode=$argv[1]??'contracts'; $goldenFile=__DIR__.'/../fixtures/action-slip-ui-contracts.json';
 if($mode==='record-contracts' || $mode==='contracts') {
     $golden=$mode==='contracts'?json_decode(file_get_contents($goldenFile),true,512,JSON_THROW_ON_ERROR):[]; $failures=[]; $routes=[];

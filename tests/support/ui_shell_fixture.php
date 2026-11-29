@@ -5,7 +5,7 @@ define('APPROOT', dirname(__DIR__, 2) . '/app');
 define('URLROOT', 'http://localhost/DTS/public');
 define('SITENAME', 'NFA Document Tracking System');
 function csrfInput() { return '<input type="hidden" name="csrf_token" value="synthetic-ui-token">'; }
-function uiFixtureShell($role, $route, $create = false, $headerFile = null, $content = '') {
+function uiFixtureShell($role, $route, $create = false, $headerFile = null, $content = '', $notifications = []) {
     $_SESSION = ['user_id'=>1,'fullname'=>'Sample User','role'=>$role];
     $_GET['url'] = $route;
     $enhancedDocumentCreate = $create;
@@ -13,7 +13,7 @@ function uiFixtureShell($role, $route, $create = false, $headerFile = null, $con
     $start = strpos($header, "    require_once APPROOT . '/models/Notification.php';");
     $end = strpos($header, '    $currentUrl =', $start);
     if ($start === false || $end === false) throw new RuntimeException('Fixture notification boundary changed.');
-    $header = substr($header, 0, $start) . '    $headerNotifications = []; $headerUnreadCount = 0; $pageFlashMessages = [];' . "\n" . substr($header, $end);
+    $header = substr($header, 0, $start) . '    $headerNotifications = ' . var_export($notifications,true) . '; $headerUnreadCount = count($headerNotifications); $pageFlashMessages = [];' . "\n" . substr($header, $end);
     ob_start(); eval('?>' . $header);
     echo $content;
     require APPROOT . '/views/layout/footer.php';
@@ -41,6 +41,13 @@ function uiFixtureComponents() {
     for($i=1;$i<=12;$i++) { echo '<tr><td>Sample document '.$i.'</td><td>'; $uiStatus=['label'=>'Released','tone'=>'info']; require APPROOT.'/views/components/status.php'; echo '</td></tr>'; }
     echo '</tbody></table></div></div>';
     return ob_get_clean();
+}
+if (($argv[1] ?? '') === 'notifications') {
+    $notifications=[];
+    for($i=1;$i<=20;$i++) $notifications[]=['id'=>$i,'title'=>'Notification '.$i,'message'=>'An action slip was released to your division. Review its details and next steps.','created_at'=>'2026-11-29 10:00:00','is_read'=>0,'link'=>'/dashboard'];
+    $content='<h1>Documents</h1>'.str_repeat('<p class="p-3">Synthetic page content for background scrolling checks.</p>',50);
+    file_put_contents($argv[2],uiFixtureShell('staff','documents',false,null,$content,$notifications));
+    exit;
 }
 if (($argv[1] ?? '') === 'status-tones') {
     ob_start();

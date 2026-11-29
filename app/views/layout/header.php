@@ -20,7 +20,7 @@
     <link href="<?php echo URLROOT; ?>/assets/dts-legacy.css" rel="stylesheet">
     <link href="<?php echo URLROOT; ?>/assets/dts-tokens.css" rel="stylesheet">
     <link href="<?php echo URLROOT; ?>/assets/dts-ui.css" rel="stylesheet">
-    <link href="<?php echo URLROOT; ?>/assets/dts-components.css" rel="stylesheet">
+    <link href="<?php echo URLROOT; ?>/assets/dts-components.css?v=<?php echo filemtime(dirname(APPROOT) . '/public/assets/dts-components.css'); ?>" rel="stylesheet">
     <?php if (in_array($dtsModule ?? '', ['documents', 'dashboard'], true)): ?><link href="<?php echo URLROOT; ?>/assets/dts-documents.css" rel="stylesheet"><?php endif; ?>
     <?php if (!empty($dtsDocumentDetail)): ?><link href="<?php echo URLROOT; ?>/assets/dts-document-details.css" rel="stylesheet"><?php endif; ?>
     <?php if (($dtsModule ?? '') === 'action-slips'): ?><link href="<?php echo URLROOT; ?>/assets/dts-action-slips.css" rel="stylesheet"><?php endif; ?>
@@ -129,6 +129,7 @@
                                 </form>
                             <?php endif; ?>
                         </div>
+                        <div class="notification-list" tabindex="0" role="region" aria-label="Notification list">
                         <?php if (!empty($headerNotifications)): ?>
                             <?php foreach ($headerNotifications as $notification): ?>
                                 <?php $target = !empty($notification['link']) ? (URLROOT . $notification['link']) : (URLROOT . '/dashboard'); ?>
@@ -141,6 +142,7 @@
                         <?php else: ?>
                             <div class="p-3 text-muted small">No notifications.</div>
                         <?php endif; ?>
+                        </div>
                     </div>
                 </div>
                 <div class="user-chip">

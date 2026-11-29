@@ -10,6 +10,7 @@ $uiHeader=['title'=>'Department Action Slip','description'=>'Direct action slips
 if (!empty($data['can_create'])) $uiHeader['actions'][]=['label'=>(($_SESSION['role'] ?? '') === 'staff') ? 'Draft Action Slip' : 'New Action Slip','url'=>URLROOT.'/actionSlips/create','primary'=>true];
 require APPROOT.'/views/components/page_header.php';
 ?>
+<?php if (($_SESSION['role'] ?? '') === 'manager'): ?>
 <div class="das-metrics">
     <div class="col-md-3"><div class="das-stat"><span class="text-uppercase small text-muted">Visible Slips</span><strong><?php echo count($data['slips'] ?? []); ?></strong></div></div>
     <div class="col-md-3"><div class="das-stat"><span class="text-uppercase small text-muted">For Action</span><strong><?php echo (int) (($data['status_counts']['For Action'] ?? 0) + ($data['status_counts']['Delegated'] ?? 0)); ?></strong></div></div>
@@ -17,6 +18,7 @@ require APPROOT.'/views/components/page_header.php';
     <div class="col-md-3"><div class="das-stat"><span class="text-uppercase small text-muted">Returned</span><strong><?php echo (int) ($data['status_counts']['Returned'] ?? 0); ?></strong></div></div>
 </div>
 
+<?php endif; ?>
 <div class="app-card list-filter-card das-filter-card mb-4">
     <form method="GET" class="das-filter-form">
         <div>

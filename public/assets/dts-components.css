@@ -67,6 +67,13 @@ body.dts-app:not(.dts-create-page) { --app-bg:var(--dts-bg); --surface-strong:va
 .dts-app:not(.dts-create-page) .topbar-user>.btn,.dts-app:not(.dts-create-page) .topbar-user>form>.btn { color:#fff; border-color:#a7cac6; background:transparent; }
 .dts-app:not(.dts-create-page) .notification-toggle { border-color:#a7cac6; background:transparent; color:#fff; border-radius:7px; width:34px; height:34px; }
 .dts-app:not(.dts-create-page) .notification-menu { color:var(--dts-ink); }
+.dts-app .notification-menu { max-height:var(--dts-notification-height, min(32rem, calc(100dvh - 5.5rem))); overflow:hidden; }
+.dts-app .notification-menu.show { display:flex; flex-direction:column; }
+html.dts-notifications-open { overflow:hidden; overscroll-behavior:none; scrollbar-gutter:stable; }
+html.dts-notifications-open body { overflow:hidden; }
+.dts-app .notification-head { flex:0 0 auto; }
+.dts-app .notification-list { flex:1 1 auto; min-height:0; overflow-y:auto; overscroll-behavior:contain; overflow-wrap:anywhere; }
+.dts-app .notification-list:focus-visible { outline:2px solid var(--dts-brand); outline-offset:-2px; }
 .dts-app:not(.dts-create-page) .content-frame { min-height:0; }
 .dts-app:not(.dts-create-page) .page-hero { padding:0; margin:0 0 .75rem; border:0; border-radius:0; background:none; box-shadow:none; }
 .dts-app:not(.dts-create-page) .section-title { font-size:var(--dts-font-title); }

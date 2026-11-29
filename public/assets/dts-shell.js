@@ -102,3 +102,30 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     });
 });
+
+// Keep the header/action outside the scrollable notification list.
+(() => {
+    function fitNotifications() {
+        document.querySelectorAll('.notification-menu.show').forEach(menu => {
+            const viewport = window.visualViewport;
+            const bottom = viewport ? viewport.offsetTop + viewport.height : window.innerHeight;
+            const available = Math.max(0, bottom - Math.max(8, menu.getBoundingClientRect().top) - 12);
+            menu.style.setProperty('--dts-notification-height', Math.min(512, available) + 'px');
+        });
+    }
+    function isNotificationToggle(event) {
+        return event.target.matches('.notification-toggle');
+    }
+    document.addEventListener('shown.bs.dropdown', event => {
+        if (!isNotificationToggle(event)) return;
+        document.documentElement.classList.add('dts-notifications-open');
+        fitNotifications();
+        requestAnimationFrame(fitNotifications);
+    });
+    document.addEventListener('hidden.bs.dropdown', event => {
+        if (!isNotificationToggle(event)) return;
+        document.documentElement.classList.remove('dts-notifications-open');
+    });
+    window.addEventListener('resize', fitNotifications);
+    if (window.visualViewport) window.visualViewport.addEventListener('resize', fitNotifications);
+})();

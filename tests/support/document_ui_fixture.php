@@ -61,6 +61,14 @@ function documentUiPage($view,$variables,$baseline=null){
     return preg_replace_callback('/<form\b[^>]*\bmethod="POST"[^>]*>/i',static function($match){$tag=$match[0];return preg_match('/\baction="[^"]*"/',$tag)?preg_replace('/\baction="[^"]*"/','action="/submitted.php"',$tag):str_replace('<form','<form action="/submitted.php"',$tag);},$page);
 }
 set_error_handler(static function($severity,$message,$file,$line){if(error_reporting()&$severity)throw new ErrorException($message,0,$severity,$file,$line);});
+if (($argv[1] ?? '') === 'metrics') {
+    $visibility=[];
+    foreach (['admin','manager','staff','custodian',''] as $role) {
+        $html=documentUiBody('documents/index.php',documentUiData($role));
+        $visibility[$role]=str_contains($html,'class="dts-metrics"');
+    }
+    echo json_encode($visibility,JSON_THROW_ON_ERROR); exit;
+}
 $baseline=in_array($argv[1] ?? '',['contracts','presentation'],true)?null:documentUiBaseline();
 if(in_array($argv[1]??'', ['contracts','record-contracts'],true)){
     $record=($argv[1]??'')==='record-contracts';
